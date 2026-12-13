@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Apex Motorworks is a fictional motorcycle dealership concept by Jessop Web Design. Explore sample motorcycles with searchable inventory and vehicle detail views.">
+<title>Apex Motorworks · The Rider’s Inventory</title>
+<style>
+:root{color-scheme:dark;--ink:#f5f2eb;--dim:#b7b5b0;--bg:#101113;--panel:#18191c;--line:#424145;--accent:#ff7931;--edge:max(22px,calc((100vw - 1312px)/2));--display:Impact,'Arial Narrow','Franklin Gothic Heavy',sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button,a,input,select,summary{-webkit-tap-highlight-color:transparent}:focus-visible{outline:3px solid var(--accent);outline-offset:4px}[hidden]{display:none!important}img{display:block;width:100%;height:auto}p{margin:0 0 1em}.shell{width:min(calc(100% - 44px),1312px);margin-inline:auto}.tag,.mono,.buy,.secondary,.navlinks,.eyebrow,.badge,summary{text-transform:uppercase;letter-spacing:.13em;font-size:.72rem;font-weight:800}.tag,.eyebrow{color:var(--accent)}.skip{position:absolute;top:4px;left:4px;padding:12px;background:var(--bg);transform:translateY(-150%);z-index:4}.skip:focus{transform:none}.topline{padding:.48rem 1rem;text-align:center;background:#282321;font-size:.7rem;letter-spacing:.12em;font-weight:800;text-transform:uppercase;color:#f5c4ab}.head{border-bottom:1px solid var(--line);background:#141517}.head-inner{min-height:73px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{display:inline-flex;align-items:center;gap:9px;font-size:1.16rem;font-weight:950;line-height:1.02;font-style:italic;letter-spacing:-.045em}.brand small{display:block;font-style:normal;font-size:.56rem;letter-spacing:.25em;color:var(--dim);margin-top:4px}.brand svg{width:29px;color:var(--accent)}.navlinks{display:flex;gap:28px;align-items:center;white-space:nowrap}.navlinks a{color:var(--dim)}.navlinks a:hover,.navlinks .nav-cta{color:var(--accent)}.nav-cta{border:1px solid var(--accent);padding:10px 14px}.hero{isolation:isolate;position:relative;min-height:clamp(555px,66vw,755px);display:grid;align-items:center;overflow:hidden;border-bottom:3px solid var(--accent);background:#18191b}.hero .hero-img{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:68% 53%}.hero:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#141315 0%,#141315ef 26%,#14131577 56%,#1413151f 100%),linear-gradient(0deg,#101113dd,transparent 32%)}.hero-main{padding:60px 0 85px}.hero .tag{display:flex;align-items:center;gap:10px}.hero .tag:before,.eyebrow:before{content:'';width:30px;height:2px;background:currentColor;display:inline-block;margin-right:8px;vertical-align:middle}.hero h1,.section-title,.detail h1,.feature h2{font:900 clamp(4rem,10vw,9.2rem)/.88 var(--display);letter-spacing:.005em;text-transform:uppercase;margin:.26em 0 .28em}.hero h1 span{color:var(--accent)}.hero p:not(.tag){color:#ddd9d2;max-width:430px;font-size:1.08rem}.buy,.secondary{display:inline-flex;align-items:center;justify-content:center;gap:13px;padding:15px 19px;border:1px solid var(--accent);min-height:48px}.buy{background:var(--accent);color:#1c120d}.buy:hover{background:#ff9e6d}.secondary{border-color:#5c5856;color:var(--ink)}.secondary:hover{border-color:var(--accent)}.hero-meta{position:absolute;right:var(--edge);bottom:28px;color:#e7dcd2;font-size:.65rem;letter-spacing:.13em;font-weight:800;text-align:right}.hero-meta b{color:var(--accent)}.strip{border-bottom:1px solid var(--line);background:#19191c}.strip-inner{display:grid;grid-template-columns:repeat(3,1fr)}.strip-inner div{padding:24px 20px;border-left:1px solid var(--line);color:var(--dim);font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;font-weight:750}.strip-inner div:last-child{border-right:1px solid var(--line)}.strip-inner b{color:var(--accent);margin-right:12px}.inventory{padding-block:78px 88px;scroll-margin-top:20px}.section-title{font-size:clamp(3rem,7vw,6rem);margin:.27em 0 .22em}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:20px}.section-head p:not(.eyebrow){color:var(--dim);max-width:350px;margin-bottom:5px}.filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:12px;padding:19px;border:1px solid var(--line);background:var(--panel)}label{display:grid;gap:6px;color:#d8d4ce;text-transform:uppercase;font-size:.67rem;letter-spacing:.14em;font-weight:800;min-width:0}input,select{appearance:auto;width:100%;min-width:0;height:45px;border:1px solid #565457;color:var(--ink);background:#101113;border-radius:0;padding:0 .65rem;text-transform:none;letter-spacing:normal}input::placeholder{color:#a7a39d}.filter-meta{display:flex;align-items:center;justify-content:space-between;margin:16px 0;color:var(--dim);gap:10px;font-size:.85rem}.reset{border:none;background:none;color:var(--ink);cursor:pointer;text-decoration:underline;text-underline-offset:4px;min-height:34px;padding-inline:4px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{border:1px solid var(--line);background:#18191b;overflow:hidden}.card a{display:block;height:100%}.card a:hover{background:#25201e}.card-image{position:relative;aspect-ratio:16/10;overflow:hidden;background:#28292b}.card img{width:100%;height:100%;object-fit:cover;object-position:52% 55%;transition:transform .25s}.card a:hover img{transform:scale(1.035)}.badge{position:absolute;top:11px;left:11px;color:#17110c;background:var(--accent);padding:5px 8px}.card-body{padding:18px}.card h3{font-size:1.42rem;margin:.3rem 0 .1rem;line-height:1.05}.card p{color:var(--dim);font-size:.82rem;margin:.4rem 0 1rem}.card-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:12px;border-top:1px solid var(--line)}.card-price{font-weight:900;font-size:1.08rem}.card-arrow{color:var(--accent);font-weight:850;font-size:.83rem}.empty{border:1px dashed var(--line);padding:36px;color:var(--dim)}.feature{background:#201d1c;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.feature-inner{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center;padding:54px 0}.feature h2{font-size:clamp(2.8rem,5.8vw,5.4rem)}.feature p:not(.eyebrow){color:var(--dim);max-width:470px;margin:0}.detail{padding-block:35px 85px}.breadcrumb{margin-bottom:20px;display:inline-block;color:var(--accent);padding:6px 0}.detail-main{display:grid;grid-template-columns:1.16fr 1fr;gap:25px;align-items:stretch}.detail-picture{position:relative;min-width:0;background:#242427}.detail-picture img{width:100%;height:100%;min-height:350px;object-fit:cover;aspect-ratio:4/3}.detail-picture small{position:absolute;bottom:10px;left:10px;background:#141416eb;padding:7px 10px;color:#f3eee5}.detail-copy{padding:clamp(19px,4vw,41px);border:1px solid var(--line);background:var(--panel)}.detail h1{font-size:clamp(2.2rem,5vw,4.7rem);margin:.3em 0}.detail-price{font-size:1.9rem;font-weight:900;margin:.5rem 0 0}.specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:22px 0;gap:0}.specs div{border-bottom:1px solid var(--line);padding:10px 5px 10px 0}.specs dt{font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}.specs dd{margin:0;font-weight:800}.detail-copy p:not(.eyebrow),.detail-demo,.foot{color:var(--dim)}.detail-demo{border-left:2px solid var(--accent);padding:7px 10px;margin:12px 0 0;font-size:.78rem}.related{margin-top:34px}.related h2{font-size:1.2rem}.foot{padding:31px 0;font-size:.85rem}.foot-inner{display:flex;align-items:baseline;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot a{text-decoration:underline;text-underline-offset:3px}.foot details{width:100%}.foot summary{cursor:pointer;width:max-content}.foot ul{margin:8px 0 0;padding-left:20px}.foot li{margin:3px 0}
+@media(max-width:860px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.detail-main{grid-template-columns:1fr}.detail-picture img{height:auto;min-height:0;max-height:510px}.feature-inner{grid-template-columns:1fr;gap:12px}}
+@media(max-width:600px){.shell{width:calc(100% - 32px)}.head-inner{min-height:65px}.navlinks{gap:10px;font-size:.62rem}.navlinks a:not(.nav-cta){display:none}.nav-cta{padding:9px}.hero{min-height:580px;align-items:end}.hero .hero-img{object-position:65% 44%}.hero:before{background:linear-gradient(0deg,#141315 10%,#141315f5 30%,#14131596 60%,#14131538 100%)}.hero h1{font-size:clamp(3rem,14vw,5rem)}.hero-main{padding:95px 0 68px}.hero-meta{bottom:13px;right:16px}.strip-inner div{padding:14px 5px;font-size:.56rem;letter-spacing:.02em}.strip-inner b{display:block;margin:0 0 2px}.inventory{padding:50px 0}.section-head{display:block}.filters{padding:11px;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.filters label:first-child{grid-column:1/-1}.grid{grid-template-columns:1fr}.card h3{font-size:1.27rem}.detail{padding-bottom:50px}.detail-picture img{aspect-ratio:4/3}.feature-inner{padding:44px 0}.foot-inner{gap:8px}}
+@media(prefers-reduced-motion:reduce){*,*::after,*::before{scroll-behavior:auto!important;transition:none!important}}
+
+.hero{grid-template-rows:minmax(0,1fr) auto;align-items:stretch}
+.hero .hero-main{align-self:center;padding-bottom:32px}
+.hero p.hero-meta{position:static;justify-self:end;margin:0 var(--edge) 22px 20px;max-width:none;font-size:.62rem;line-height:1.4}
+.hero h1,.section-title,.feature h2,.detail h1{line-height:1.01;overflow-wrap:anywhere}
+.section-head>div{min-width:0}
+.card-bottom{flex-wrap:wrap}
+.detail-picture{display:grid;grid-template-rows:minmax(0,1fr) auto;align-items:stretch}
+.detail-picture small{position:static;padding:8px 10px}
+@media(max-width:600px){
+ .hero .hero-main{align-self:end;padding-bottom:25px}
+ .hero p.hero-meta{margin-right:16px;margin-bottom:13px}
+ .head-inner{gap:8px}
+ .navlinks{white-space:normal;text-align:center}
+}
+</style>
+<style>.detail-picture img{object-fit:contain;background:#202122}.card-image img{object-position:center}.footer a{overflow-wrap:anywhere}</style><meta name="theme-color" content="#141517">
+<style>@media(max-width:700px){input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="hidden"]),textarea,select{font-size:16px}}</style>
+<link rel="stylesheet" href="../assets/jwd-mobile-chrome.css"><style>html{background-color:#141517;--jwd-nav-solid:#141517}</style><script defer src="../assets/jwd-mobile-chrome.js"></script><meta name="robots" content="noindex,follow">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topline">Portfolio concept · Fictional dealership · No actual sales</div>
+<header class="head jwd-mobile-edge"><div class="shell head-inner">
+<a class="brand" href="#home" aria-label="Apex Motorworks home"><svg viewBox="0 0 34 34" fill="currentColor" aria-hidden="true"><path d="M2 28 16 5h6l10 23h-7l-3-8h-9l-5 8zm14-13h4l-2-5z"/><path d="M2 31h30v2H2z"/></svg><span>APEX<small>MOTORWORKS</small></span></a>
+<nav class="navlinks" aria-label="Primary"><a href="#inventory">Inventory</a><a href="#about">Concept</a><a class="nav-cta" href="../index.html#work">Back to portfolio <span aria-hidden="true">↗</span></a></nav>
+</div></header>
+<main id="main">
+<div id="landing">
+<section class="hero" aria-labelledby="hero-title">
+<img class="hero-img" src="../assets/exp-moto-hero.webp" srcset="../assets/exp-moto-hero-small.webp 780w, ../assets/exp-moto-hero.webp 1680w" sizes="100vw" width="1680" height="1000" alt="" fetchpriority="high">
+<div class="shell hero-main"><p class="tag">Independent motorcycle showroom concept</p><h1 id="hero-title">Built for<br><span>the ride.</span></h1><p>Sport, street, and long-way-home machines. Explore a rider-first showroom built around the bikes, the details, and a better way to browse.</p><a class="buy" href="#inventory">Explore inventory <span aria-hidden="true">↓</span></a></div>
+<p class="hero-meta"><b>01 /</b> ARTISTIC TRACK PHOTO &nbsp;·&nbsp; NOT INVENTORY</p>
+</section>
+<div class="strip" role="group" aria-label="Concept sections"><div class="shell strip-inner"><div><b>01</b> Sport &amp; supersport</div><div><b>02</b> Cruiser &amp; street</div><div><b>03</b> Scrambler &amp; backroads</div></div></div>
+<section class="inventory shell" id="inventory" aria-labelledby="inventory-title">
+<div class="section-head"><div><p class="eyebrow">The showroom</p><h2 class="section-title" id="inventory-title">Find your machine.</h2></div><p>Search by model or narrow the lineup by category and budget. All listings and prices are sample data.</p></div>
+<form id="filters" class="filters" role="search">
+<label>Search motorcycles<input type="search" id="search" placeholder="Try Yamaha, Ninja, or cruiser" autocomplete="off"></label>
+<label>Category<select id="category"><option value="">All categories</option><option>Sport</option><option>Cruiser</option><option>Scrambler</option></select></label>
+<label>Maximum price<select id="price"><option value="">Any price</option><option value="7000">Up to $7,000</option><option value="10000">Up to $10,000</option><option value="15000">Up to $15,000</option><option value="20000">Up to $20,000</option></select></label>
+<label>Sort by<select id="sort"><option value="">Featured first</option><option value="asc">Price: low to high</option><option value="desc">Price: high to low</option><option value="new">Newest model year</option></select></label>
+</form>
+<div class="filter-meta"><output id="count" aria-live="polite"></output><button id="reset" class="reset" type="button">Clear filters</button></div>
+<div id="grid" class="grid"></div><p id="empty" class="empty" hidden>No sample bikes match. Try changing the search, raising the price, or clearing filters.</p>
+<noscript><p class="empty">Enable JavaScript to use the demonstration inventory and individual model pages.</p></noscript>
+</section>
+<section class="feature" id="about"><div class="shell feature-inner"><div><p class="eyebrow">Built by Jessop Web Design</p><h2>A showroom,<br>not a sales pitch.</h2></div><p>This is a custom portfolio experiment for an independent motorcycle dealer. It shows how a small inventory can be searched, compared and shared without making riders dig through listings. Apex Motorworks is fictional. No bike can be purchased, financed, reserved or booked here.</p></div></section>
+</div>
+<section class="detail shell" id="detail" hidden aria-label="Sample vehicle details"></section>
+</main>
+<footer class="foot"><div class="shell foot-inner">
+<p>Apex Motorworks · Fictional dealership concept by <a href="../index.html">Jessop Web Design</a>.</p>
+<a href="#inventory">Browse sample inventory ↑</a>
+<details><summary>Image credits and permissions</summary><p>The artistic track hero photograph is not inventory. Listing photos depict the indicated make, model and model year; prices, mileage, availability and the dealership are fictional. No affiliation or endorsement is implied.</p><ul>
+<li><a href="https://www.pexels.com/photo/rider-on-yamaha-motorcycle-18352679/">Artistic track hero photo</a> · <a href="https://www.pexels.com/legal-pages/license/">Pexels license</a> · not pictured inventory.</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Yamaha_R1_RN49.jpg">2018 YZF-R1</a> · Docloerch · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · resized/re-encoded for the web.</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Ducati_Panigale_V4_Unica_2023.jpg">2023 Panigale V4 Unica</a> · 2022mmbcu · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · resized/re-encoded for the web.</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:2007_Honda_CBR_600_RR.jpg">2007 CBR600RR</a> · Heselnut · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · resized/re-encoded for the web.</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_400.jpg">2018 Ninja 400</a> · Rikita · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · resized/re-encoded for the web.</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Harley-Davidson_Sportster_XL883_2007.JPG">2007 Sportster XL883</a> · Abhijit.thakur · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · resized/re-encoded for the web.</li>
+<li><a href="https://commons.wikimedia.org/wiki/File:2015_Ducati_Scrambler_Urban_Enduro.JPG">2015 Scrambler Urban Enduro</a> · Dennis Bratland · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · resized/re-encoded for the web.</li>
+</ul></details>
+</div></footer>
+<script>
+'use strict';
+const bikes=[
+{id:'yamaha-yzf-r1',make:'Yamaha',model:'YZF-R1',year:2018,category:'Sport',price:11750,miles:9240,engine:'998 cc',image:'yamaha',alt:'2018 Yamaha YZF-R1 RN49, photographed in profile',text:'A liter-class supersport with the distinctive character of a crossplane inline-four. The sample listing pairs sport-bike photography with the information a buyer needs to compare quickly.'},
+{id:'ducati-panigale-v4',make:'Ducati',model:'Panigale V4 Unica',year:2023,category:'Sport',price:25900,miles:3820,engine:'1,103 cc',image:'ducati',alt:'2023 Ducati Panigale V4 Unica at a motorcycle exhibition',text:'A Ducati Panigale V4 with a distinctive Unica finish. This concept listing shows a matching model-year photo and uses invented pricing and mileage for demonstration.'},
+{id:'honda-cbr600rr',make:'Honda',model:'CBR600RR',year:2007,category:'Sport',price:6490,miles:16800,engine:'599 cc',image:'honda',alt:'2007 Honda CBR600RR',text:'A middleweight supersport sample for buyers comparing a 600 with the larger bikes in the lineup. The scale and layout are tuned for reading on a phone.'},
+{id:'kawasaki-ninja-400',make:'Kawasaki',model:'Ninja 400',year:2018,category:'Sport',price:3890,miles:11640,engine:'399 cc',image:'kawasaki',alt:'2018 Kawasaki Ninja 400 at Kawasaki Good Times World',text:'A lightweight sport-bike entry in the sample inventory. Its accessible price illustrates how a rider can narrow the showroom by budget and compare categories.'},
+{id:'harley-sportster-xl883',make:'Harley-Davidson',model:'Sportster XL883',year:2007,category:'Cruiser',price:5490,miles:14700,engine:'883 cc',image:'cruiser',alt:'2007 Harley-Davidson Sportster XL883',text:'A low-slung cruiser sample that gives riders an alternative to the sport-heavy inventory. The photograph shows the same model and model year; mileage and price are fictional.'},
+{id:'ducati-scrambler-urban-enduro',make:'Ducati',model:'Scrambler Urban Enduro',year:2015,category:'Scrambler',price:5790,miles:9850,engine:'803 cc',image:'scrambler-urban',alt:'2015 Ducati Scrambler Urban Enduro at the Seattle International Motorcycle Show',text:'An upright street-bike sample with an everyday-riding focus. The distinct detail link is designed to be shared without losing track of which motorcycle it describes.'}
+];
+const $=id=>document.getElementById(id), list=$('grid'), detail=$('detail'), landing=$('landing');
+const money=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}), mi=new Intl.NumberFormat('en-US');
+function card(v){return '<article class="card"><a href="#bike/'+v.id+'"><div class="card-image"><img src="../assets/exp-moto-'+v.image+'-exact.webp" alt="'+v.alt+'" loading="lazy" width="950" height="594"><span class="badge">'+v.category+'</span></div><div class="card-body"><span class="tag">'+v.year+' / '+v.make+'</span><h3>'+v.model+'</h3><p>'+v.engine+' · '+mi.format(v.miles)+' mi · Sample listing</p><div class="card-bottom"><span class="card-price">'+money.format(v.price)+'</span><span class="card-arrow">View details ↗</span></div></div></a></article>'}
+function update(){
+ const q=$('search').value.toLowerCase().trim().split(/\s+/).filter(Boolean), cat=$('category').value, cap=Number($('price').value);
+ const result=bikes.filter(v=>{
+ const hay=[v.make,v.model,v.year,v.category,v.engine,v.id].join(' ').toLowerCase();
+ return q.every(word=>hay.includes(word))&&(!cat||v.category===cat)&&(!cap||v.price<=cap);
+ });
+ const order=$('sort').value;
+ if(order==='asc')result.sort((a,b)=>a.price-b.price);
+ if(order==='desc')result.sort((a,b)=>b.price-a.price);
+ if(order==='new')result.sort((a,b)=>b.year-a.year);
+ list.innerHTML=result.map(card).join('');
+ $('empty').hidden=result.length>0;
+ $('count').textContent=result.length+' sample '+(result.length===1?'bike':'bikes');
+}
+$('filters').addEventListener('submit',e=>{e.preventDefault();update()});
+$('filters').addEventListener('input',update);
+$('filters').addEventListener('change',update);
+$('reset').addEventListener('click',()=>{$('filters').reset();update();$('search').focus()});
+let inventoryOpener=null;
+list.addEventListener('click',event=>{
+ const link=event.target.closest('a[href^="#bike/"]');
+ if(link&&!event.defaultPrevented&&event.button===0&&!event.metaKey&&!event.ctrlKey&&!event.shiftKey&&!event.altKey)inventoryOpener=link.getAttribute('href');
+});
+function route(){
+ const h=location.hash, detailRoute=h.startsWith('#bike/');
+ const aliases={'harley-iron-883':'harley-sportster-xl883','ducati-scrambler-icon':'ducati-scrambler-urban-enduro'};
+ const match=detailRoute&&bikes.find(v=>v.id===(aliases[h.slice(6)]||h.slice(6)));
+ const wasDetail=!detail.hidden;
+ landing.hidden=detailRoute;detail.hidden=!detailRoute;
+ if(detailRoute){
+  if(!match){
+   document.title='Sample listing not found · Apex Motorworks';
+   detail.innerHTML='<a class="breadcrumb" href="#inventory">← Back to inventory</a><h1 tabindex="-1">Listing not found.</h1><p>This URL does not match a sample listing. Browse the concept inventory for an available example.</p>';
+  }else{
+   const v=match;
+   document.title=v.year+' '+v.make+' '+v.model+' · Apex Motorworks';
+   detail.innerHTML='<a class="breadcrumb" href="#inventory">← Back to inventory</a><div class="detail-main"><div class="detail-picture"><img src="../assets/exp-moto-'+v.image+'-exact.webp" width="950" height="712" alt="'+v.alt+'"><small>Matching model/year photo · sample listing</small></div><article class="detail-copy"><p class="eyebrow">'+v.category+' / sample listing</p><h1 tabindex="-1">'+v.year+' '+v.make+' '+v.model+'</h1><p class="detail-price">'+money.format(v.price)+'</p><dl class="specs"><div><dt>Model year</dt><dd>'+v.year+'</dd></div><div><dt>Sample mileage</dt><dd>'+mi.format(v.miles)+' mi</dd></div><div><dt>Engine</dt><dd>'+v.engine+'</dd></div><div><dt>Category</dt><dd>'+v.category+'</dd></div></dl><p>'+v.text+'</p><a class="secondary" href="#inventory">Compare sample inventory <span aria-hidden="true">↗</span></a><p class="detail-demo">Demonstration only. No purchase, financing, reservation, or test ride is available.</p></article></div><section class="related" aria-labelledby="related-title"><h2 id="related-title">More sample bikes</h2><div class="grid">'+bikes.filter(i=>i.id!==v.id).sort((a,b)=>Number(b.category===v.category)-Number(a.category===v.category)).slice(0,3).map(card).join('')+'</div></section>';
+  }
+  scrollTo(0,0);detail.querySelector('h1')?.focus({preventScroll:true});
+ }else{
+  document.title='Apex Motorworks · The Rider’s Inventory';
+  if(h==='#home'){scrollTo(0,0);return}
+  if(h==='#inventory'||h==='#about'||(!h&&wasDetail)){
+   const target=document.getElementById(h?h.slice(1):'inventory');
+   requestAnimationFrame(()=>{
+    if(wasDetail&&h!=='#about'&&inventoryOpener){
+     const link=[...list.querySelectorAll('a[href^="#bike/"]')].find(x=>x.getAttribute('href')===inventoryOpener);
+     inventoryOpener=null;
+     if(link){link.focus();return}
+    }
+    target?.scrollIntoView();
+    if(wasDetail){const heading=target?.querySelector('h2');heading?.setAttribute('tabindex','-1');heading?.focus({preventScroll:true})}
+   });
+  }
+ }
+}
+addEventListener('hashchange',route);update();route();
+</script>
+</body>
+</html>

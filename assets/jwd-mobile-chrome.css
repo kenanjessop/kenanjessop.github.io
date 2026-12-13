@@ -1,0 +1,9 @@
+/* Keep native Safari's default, inset viewport; give it a solid, viewport-attached navigation edge. */
+@media (max-width:950px) {
+  html { scroll-padding-block-start:var(--jwd-mobile-nav-height, var(--jwd-mobile-nav-fallback, 72px)); }
+  .jwd-mobile-edge {
+    position:sticky; inset-block-start:0; z-index:20;
+    background-color:var(--jwd-nav-solid);
+    -webkit-backdrop-filter:none; backdrop-filter:none;
+  }
+}

@@ -155,7 +155,7 @@
     paused=!paused;
     if(!paused)blocked=false;
     try{localStorage.setItem("jwd-background-motion",paused?"off":"on");}catch{}
-    update();reveals();
+    update();
   });
   document.addEventListener("visibilitychange",update);
   window.addEventListener("pagehide",event=>{if(!event.persisted){streamReader?.cancel().catch(()=>{});if(objectURL)URL.revokeObjectURL(objectURL);}});
@@ -172,27 +172,7 @@
     onScreen=a.bottom>0&&a.top<innerHeight&&a.height>0;
     if(onScreen)update();
   }
-  let intro;
-  const parts=[...document.querySelectorAll("main section:not(.hero) h2, main section:not(.hero) .sub, .benefit, .step, .project-preview, .price")];
-  function reveals(){
-    intro?.disconnect();
-    parts.forEach(p=>delete p.dataset.reveal);
-    document.documentElement.classList.toggle("jwd-in",permitted());
-    if(!permitted()||!("IntersectionObserver" in window))return;
-    intro=new IntersectionObserver(entries=>{
-      for(const e of entries){
-        if(e.intersectionRatio>=.10)e.target.dataset.reveal="shown";
-        else if(!e.isIntersecting)e.target.dataset.reveal="waiting";
-      }
-    },{threshold:[0,.10]});
-    parts.forEach((p,i)=>{
-      if(p.getBoundingClientRect().top>=innerHeight)p.dataset.reveal="waiting";
-      p.style.setProperty("--reveal-delay",(i%3)*42+"ms");
-      intro.observe(p);
-    });
-  }
-  const change=()=>{update();reveals();};
+  const change=()=>{update();};
   if(os.addEventListener)os.addEventListener("change",change);
   else os.addListener?.(change);
-  reveals();
 })();

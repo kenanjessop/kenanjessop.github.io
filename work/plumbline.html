@@ -24,7 +24,7 @@
 @media(max-width:760px){.splithead,.calc-grid{grid-template-columns:1fr;gap:.85rem}.splithead p{justify-self:start}.hero img{object-position:56% center}.hero{min-height:585px}.hero-caption{font-size:.55rem}.workgrid{grid-template-columns:1fr 1fr}.shot:first-child{grid-column:1/-1;grid-row:auto}.shot:first-child img{max-height:none}.nav ul{gap:.65rem}.nav li a{letter-spacing:.04em}.nav li a.btn{padding-inline:.55rem}.processline{row-gap:1.25rem}}
 @media(max-width:520px){.top .wrap{font-size:.57rem;letter-spacing:.05em}.nav{flex-wrap:wrap;padding:.75rem 0;gap:.7rem}.nav ul{width:100%;justify-content:space-between}.nav li a{display:flex;align-items:center;min-height:40px}.hero{min-height:550px}.hero h1{font-size:clamp(3.1rem,13vw,5.2rem)}.hero-in{padding-bottom:3.35rem}.hero .shade{background:linear-gradient(90deg,#101510c9,transparent 100%),linear-gradient(0deg,#101510f2,transparent 76%)}.hero-caption{right:5%}.scopebar .wrap{grid-template-columns:repeat(2,1fr)}.scopebar span{border:1px solid #384536}.servicegrid,.workgrid,.processline{grid-template-columns:1fr}.step{border-bottom:1px solid #aaa99a;padding-bottom:1rem}.shot img,.shot:first-child img{aspect-ratio:16/10;height:auto}.field-grid{grid-template-columns:1fr}.foot .wrap{display:block}.foot a{display:inline-block;margin-top:.65rem}}
 </style>
-<meta name="robots" content="noindex,nofollow">
+<meta name="robots" content="noindex,follow">
 <style>
     .jwd-gallery-zoom{appearance:none;display:block;width:100%;padding:0;border:0;background:transparent;color:inherit;cursor:zoom-in;text-align:inherit;overflow:hidden}
     .jwd-gallery-overlay{position:absolute;inset:0;height:100%;z-index:1}
@@ -40,22 +40,24 @@
     .jwd-photo-dialog footer[hidden]{display:none}
     @media(max-width:420px){.jwd-photo-dialog button{padding-inline:9px}.jwd-photo-dialog header,.jwd-photo-dialog footer{padding-inline:9px}}
 </style>
-</head>
+<style>@media(max-width:520px){.nav li a{min-height:44px}.hero-caption{max-width:calc(100% - 38px);text-align:right;overflow-wrap:anywhere}}</style><style>html{background-color:#151916}</style>
+<style>@media(max-width:700px){input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="hidden"]),textarea,select{font-size:16px}}@supports(height:100dvh){.jwd-photo-dialog{max-height:calc(100dvh - 20px)}.jwd-photo-dialog img{max-height:70dvh}}</style>
+<link rel="stylesheet" href="../assets/jwd-mobile-chrome.css"><style>html{background-color:#151916;--jwd-nav-solid:#151916}</style><script defer src="../assets/jwd-mobile-chrome.js"></script><style>@media(max-width:520px){.jwd-mobile-edge .nav{padding-block:.55rem;row-gap:.38rem}}</style></head>
 <body id="top">
 <a class="skip" href="#content">Skip to content</a>
 <div class="top" role="region" aria-label="Concept project information"><div class="wrap"><a href="../index.html#work">← Jessop Web Design portfolio</a><span>Fictional website concept</span></div></div>
-<header class="wrap nav">
+<div class="jwd-mobile-edge"><header class="wrap nav">
 <a class="brand" href="#top" aria-label="Plumbline, back to top"><svg viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect x="1" y="1" width="42" height="42" stroke="currentColor" stroke-width="2"/><path d="M22 5v16m-9 0h18l-9 16-9-16Z" stroke="currentColor" stroke-width="2.4"/><path d="M5 13h9m16 0h9M6 30h6m20 0h6" stroke="currentColor" stroke-width="1.5"/></svg><div><span>PLUMBLINE</span><small>Sitework &amp; excavation</small></div></a>
 <nav aria-label="Main navigation"><ul><li><a href="#services">Services</a></li><li><a href="#field-notes">Gallery</a></li><li><a class="btn" href="#estimate">Estimator ↗</a></li></ul></nav>
-</header>
+</header></div>
 <main id="content">
 <section class="hero" aria-labelledby="headline">
-<img width="1185" height="667" src="../assets/plumb-photo-hero.webp" alt="Aerial view of excavators and exposed soil at an active construction site" fetchpriority="high">
+<img width="1185" height="667" src="../assets/plumb-photo-hero.webp" srcset="../assets/plumb-photo-hero-small.webp 780w, ../assets/plumb-photo-hero.webp 1185w" sizes="100vw" alt="Aerial view of excavators and exposed soil at an active construction site" fetchpriority="high">
 <div class="shade" aria-hidden="true"></div>
 <div class="wrap hero-in"><span class="eyebrow">Earthwork · Site preparation</span><h1 id="headline">Get the ground <span>right.</span></h1><p>Excavation, grading and drainage for building sites that need a solid start. Compare the work by scope, then model a planning range before you commit.</p><div class="hero-actions"><a class="btn" href="#estimate">Estimate your project ↗</a><a class="btn ghost" href="#services">Explore services ↓</a></div></div>
 <span class="hero-caption">Reference imagery / 01</span>
 </section>
-<div class="scopebar" aria-label="Service categories"><div class="wrap"><span><b>01</b> Excavation</span><span><b>02</b> Grading</span><span><b>03</b> Drainage</span><span><b>04</b> Access &amp; clearing</span></div></div>
+<div class="scopebar" role="group" aria-label="Service categories"><div class="wrap"><span><b>01</b> Excavation</span><span><b>02</b> Grading</span><span><b>03</b> Drainage</span><span><b>04</b> Access &amp; clearing</span></div></div>
 <section id="services" class="block paper"><div class="wrap">
 <div class="splithead reveal"><div><span class="section-code">01 / Scope of work</span><h2>From rough<br>ground to ready.</h2></div><p>Each service starts with the same questions: what stays, what moves, where water goes and how machinery gets in.</p></div>
 <div class="servicegrid reveal">
@@ -118,7 +120,7 @@
 <noscript><p class="help">Turn on JavaScript to use this local demo estimator.</p></noscript>
 </form>
 </div>
-<div class="result" aria-labelledby="range-title">
+<div class="result" role="group" aria-labelledby="range-title">
 <span class="eyebrow">Demo output / USD</span>
 <h3 id="range-title">Illustrative range</h3>
 <div role="status" aria-live="polite" aria-atomic="true"><output id="range" for="kind dig-length dig-width dig-depth grade-area grade-work drain-length drain-depth clear-area clear-growth access haul">Not calculated</output><p id="assumptions" class="help">Choose your scope and dimensions, then calculate.</p></div>

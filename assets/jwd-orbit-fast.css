@@ -156,9 +156,6 @@ main section.hero{isolation:isolate;position:relative;overflow:hidden;padding-bl
  .orbit-stage[data-mode=fallback][data-running] .orbit-fallback-mesh{animation:signal-ring 13s linear infinite}
  .orbit-stage[data-mode=fallback][data-running] .orbit-fallback i{animation:signal-light 5.6s ease-in-out infinite}
  .orbit-stage[data-mode=fallback][data-running] .orbit-fallback b{animation:signal-light-alt 8.1s ease-in-out infinite}
- .jwd-in [data-reveal]{transition:transform .64s cubic-bezier(.24,.7,.25,1),opacity .62s cubic-bezier(.24,.7,.25,1);transition-delay:var(--reveal-delay,0ms)}
- .jwd-in [data-reveal="waiting"]{transform:translateY(17px);opacity:.78}
- .jwd-in [data-reveal]:focus-within{transform:none;opacity:1;transition:none}
 }
 @keyframes signal-ring{0%{opacity:.28;transform:rotate(0deg) scale(.83)}100%{opacity:.28;transform:rotate(360deg) scale(.83)}}
 @keyframes signal-light{0%,100%{opacity:.22;transform:translate3d(-27%,-10%,0)}50%{opacity:.78;transform:translate3d(24%,5%,0)}}
