@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#0B0F14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a1521" />
   <meta name="color-scheme" content="dark light" />
   <meta name="robots" content="index,follow" />
 
@@ -37,12 +37,20 @@
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="shortcut icon" href="favicon.png" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
-    rel="stylesheet"
-  />
+  <script>
+    (() => {
+      if (!window.fetch || document.hidden || (location.hash && location.hash !== "#top")) return;
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      try { if (localStorage.getItem("jwd-background-motion") === "off") return; } catch {}
+      const mobile = matchMedia("(max-width: 800px), (pointer: coarse)").matches || navigator.connection?.saveData;
+      const format = 'video/mp4; codecs="avc1.' + (mobile ? '64001f' : '640020') + '"';
+      const streaming = [window.ManagedMediaSource, window.MediaSource].some(API => API?.isTypeSupported?.(format));
+      const file = "assets/jwd-systems-" + (mobile ? "mobile" : "desktop") + (streaming ? "-stream" : "") + ".mp4";
+      const request = streaming ? {credentials:"same-origin"} : {headers:{Range:"bytes=0-1"},credentials:"same-origin"};
+      window.__jwdWarm = {mobile, streaming, response:fetch(file, request).catch(() => null)};
+    })();
+  </script>
+  <link rel="preload" href="assets/jwd-manrope.woff2" as="font" type="font/woff2" crossorigin>
 
   <style>
     :root{
@@ -809,6 +817,7 @@
     @media(max-width:740px){#work .project--landscape .project-preview{min-height:0}}
     @media(prefers-reduced-motion:reduce){#work .project-link{transition:none}}
   </style>
+  <link rel="stylesheet" href="assets/jwd-orbit-fast.css">
 
   <script type="application/ld+json">
   {
@@ -833,12 +842,13 @@
 
 <body>
   <a class="skip" href="#main">Skip to content</a>
+  <a class="skip skip-motion" href="#site-motion" hidden>Skip to background motion setting</a>
 
   <header>
     <div class="wrap">
       <div class="nav">
         <a class="brand" href="#top" aria-label="Jessop Web Design home">
-          <img class="mark" src="assets/jwd-mark.webp" width="67" height="34" alt="" fetchpriority="high">
+          <img class="mark" src="assets/jwd-mark.webp" width="106" height="54" alt="" fetchpriority="high">
           <span><span class="brand-name">Jessop Web Design</span><small>Independent web design</small></span>
         </a>
         <nav class="primary-nav" aria-label="Primary">
@@ -861,9 +871,18 @@
   <main id="main" tabindex="-1">
     <section class="hero" id="top" aria-labelledby="mainTitle">
       <div class="wrap heroGrid">
-        <div>
+        <div class="kinetic-title">
           <div class="kicker"><span class="dot" aria-hidden="true"></span> Custom-coded · no templates</div>
           <h1 id="mainTitle">Websites that feel established the moment they load.</h1>
+        </div>
+        <figure class="orbit-art" aria-hidden="true">
+          <div class="orbit-stage" id="orbit-stage">
+            <img class="orbit-poster" src="assets/jwd-systems-poster.webp" width="1080" height="792" alt="" decoding="async" fetchpriority="high">
+            <div class="orbit-fallback"><div class="orbit-fallback-mesh"></div><i></i><b></b></div>
+            <video class="orbit-film" width="1080" height="792" muted playsinline loop preload="none" disablepictureinpicture disableremoteplayback tabindex="-1"></video>
+          </div>
+        </figure>
+        <div class="kinetic-body">
           <p class="lead">Custom websites that help service businesses look credible, show their work, and make it easy for customers to call or request a quote.</p>
           <div class="heroActions">
             <a class="btn primary" href="#contact" data-intent="Free website preview">Get a Free Website Preview</a>
@@ -875,33 +894,6 @@
             <span class="chip"><svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><b>Search-friendly</b></span>
             <span class="chip"><svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-5 6 5 6m8-12 5 6-5 6m-3-14-2 16"/></svg><b>Hand-coded</b></span>
           </div>
-        </div>
-        <div class="mock" aria-hidden="true">
-          <div class="mock-top"><span class="window-dots"><i></i><i></i><i></i></span><span>Jessop Web Design</span></div>
-          <div class="mock-body">
-            <span class="mock-label">Custom development / Churchville, VA</span>
-            <strong>Show the work. Make the next step clear.</strong>
-            <svg class="mock-art" viewBox="0 0 420 174" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <defs><pattern id="guide" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0v16" stroke="#426775" stroke-width=".7" opacity=".52"/></pattern></defs>
-              <path d="M1 1h418v172H1z" fill="url(#guide)" stroke="#41616e"/>
-              <rect x="25" y="23" width="266" height="126" rx="8" fill="#142733" stroke="#86d2c9" stroke-width="1.4"/>
-              <path d="M26 46h264" stroke="#426775"/>
-              <circle cx="41" cy="35" r="2.5" fill="#63dfd0"/>
-              <circle cx="51" cy="35" r="2.5" fill="#75949a"/>
-              <circle cx="61" cy="35" r="2.5" fill="#75949a"/>
-              <path d="M44 67h107m-107 12h80m-80 16h94m-94 8h64" stroke="#719198" stroke-width="3" stroke-linecap="round"/>
-              <rect x="44" y="117" width="58" height="13" rx="3" fill="#62dacc"/>
-              <rect x="171" y="64" width="98" height="66" rx="4" fill="#284650"/>
-              <path d="m177 118 22-26 15 17 17-24 31 35" stroke="#83dfd3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-              <rect x="253" y="45" width="83" height="117" rx="10" fill="#112530" stroke="#97e5d9" stroke-width="1.5"/>
-              <path d="M277 56h34m-45 15h45m-45 8h34" stroke="#809fa5" stroke-width="2.5" stroke-linecap="round"/>
-              <rect x="266" y="89" width="56" height="32" rx="4" fill="#294951"/>
-              <path d="m271 114 11-11 8 6 10-13 15 18" stroke="#83dfd3" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-              <rect x="266" y="130" width="37" height="10" rx="3" fill="#62dacc"/>
-              <path d="M353 84h30m-15-15v30m-15 36h30" stroke="#637d86" stroke-width="1.5" stroke-linecap="round"/>
-            </svg>
-          </div>
-          <div class="mock-base"><span>01 / Design</span><span>02 / Build</span><span>03 / Launch</span></div>
         </div>
       </div>
     </section>
@@ -920,14 +912,14 @@
     </section>
     <section id="work">
       <div class="wrap">
-        <p class="eyebrow">Portfolio / Concept projects</p>
-        <h2>See what a site could do for your business.</h2>
-        <p class="sub">Explore three interactive concept websites, shown here on desktop and mobile. These are not commissioned client projects.</p>
+        <div class="work-heading"><div><p class="eyebrow">Portfolio / Concept projects</p>
+        <h2>See what a site could do for your business.</h2></div>
+        <p class="sub">Explore three interactive concept websites, shown here on desktop and mobile. These are not commissioned client projects.</p></div>
         <div class="workGrid">
           <article class="project project--landscape">
             <figure class="project-preview">
-              <img class="project-screen project-screen--desktop" src="assets/preview-ridge-and-root-desktop-640.webp" srcset="assets/preview-ridge-and-root-desktop-640.webp 640w, assets/preview-ridge-and-root-desktop-1280.webp 1280w, assets/preview-ridge-and-root-desktop-1920.webp 1920w" sizes="(max-width: 740px) 75vw, 620px" width="1920" height="1200" alt="Ridge and Root live demo homepage on desktop" loading="lazy" decoding="async">
-              <img class="project-screen project-screen--mobile" src="assets/preview-ridge-and-root-mobile-320.webp" srcset="assets/preview-ridge-and-root-mobile-320.webp 320w, assets/preview-ridge-and-root-mobile-640.webp 640w, assets/preview-ridge-and-root-mobile-780.webp 780w" sizes="(max-width: 740px) 22vw, 145px" width="780" height="1560" alt="Ridge and Root live demo homepage on mobile" loading="lazy" decoding="async">
+              <img class="project-screen project-screen--desktop" src="assets/preview-ridge-and-root-desktop-640.webp" srcset="assets/preview-ridge-and-root-desktop-640.webp 640w, assets/preview-ridge-and-root-desktop-1280.webp 1280w, assets/preview-ridge-and-root-desktop-1920.webp 1920w" sizes="(max-width: 760px) 76vw, 55vw" width="1920" height="1200" alt="Ridge and Root live demo homepage on desktop" loading="lazy" decoding="async">
+              <img class="project-screen project-screen--mobile" src="assets/preview-ridge-and-root-mobile-320.webp" srcset="assets/preview-ridge-and-root-mobile-320.webp 320w, assets/preview-ridge-and-root-mobile-640.webp 640w, assets/preview-ridge-and-root-mobile-780.webp 780w" sizes="(max-width: 760px) 20vw, 13vw" width="780" height="1560" alt="Ridge and Root live demo homepage on mobile" loading="lazy" decoding="async">
               <figcaption>Desktop <span aria-hidden="true">/</span> Mobile</figcaption>
             </figure>
             <div class="project-body">
@@ -935,13 +927,13 @@
               <h3>Ridge &amp; Root</h3>
               <span class="project-concept">Concept project</span>
               <p>An editorial landscaping site with full-bleed garden photography and a gallery you can browse by keyboard. The project planner turns selected services into a sample brief.</p>
-              <a class="project-link" href="work/ridge-and-root.html" target="_blank" rel="noopener noreferrer" aria-label="View Live Website: Ridge and Root (opens in a new tab)">View Live Website <svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+              <a class="project-link" href="work/ridge-and-root.html" target="_blank" rel="noopener noreferrer" aria-label="View Live Website: Ridge and Root (opens in a new tab)">View Live Website</a>
             </div>
           </article>
           <article class="project project--detail">
             <figure class="project-preview">
-              <img class="project-screen project-screen--desktop" src="assets/preview-night-shift-desktop-640.webp" srcset="assets/preview-night-shift-desktop-640.webp 640w, assets/preview-night-shift-desktop-1280.webp 1280w, assets/preview-night-shift-desktop-1920.webp 1920w" sizes="(max-width: 740px) 75vw, 510px" width="1920" height="1200" alt="Night Shift live demo homepage on desktop" loading="lazy" decoding="async">
-              <img class="project-screen project-screen--mobile" src="assets/preview-night-shift-mobile-320.webp" srcset="assets/preview-night-shift-mobile-320.webp 320w, assets/preview-night-shift-mobile-640.webp 640w, assets/preview-night-shift-mobile-780.webp 780w" sizes="(max-width: 740px) 22vw, 124px" width="780" height="1560" alt="Night Shift live demo homepage on mobile" loading="lazy" decoding="async">
+              <img class="project-screen project-screen--desktop" src="assets/preview-night-shift-desktop-640.webp" srcset="assets/preview-night-shift-desktop-640.webp 640w, assets/preview-night-shift-desktop-1280.webp 1280w, assets/preview-night-shift-desktop-1920.webp 1920w" sizes="(max-width: 760px) 76vw, 40vw" width="1920" height="1200" alt="Night Shift live demo homepage on desktop" loading="lazy" decoding="async">
+              <img class="project-screen project-screen--mobile" src="assets/preview-night-shift-mobile-320.webp" srcset="assets/preview-night-shift-mobile-320.webp 320w, assets/preview-night-shift-mobile-640.webp 640w, assets/preview-night-shift-mobile-780.webp 780w" sizes="(max-width: 760px) 20vw, 10vw" width="780" height="1560" alt="Night Shift live demo homepage on mobile" loading="lazy" decoding="async">
               <figcaption>Desktop <span aria-hidden="true">/</span> Mobile</figcaption>
             </figure>
             <div class="project-body">
@@ -949,13 +941,13 @@
               <h3>Night Shift</h3>
               <span class="project-concept">Concept project</span>
               <p>A cinematic detailing site with high-contrast photography and a package finder. Pick a treatment and it carries straight into the sample quote.</p>
-              <a class="project-link" href="work/night-shift.html" target="_blank" rel="noopener noreferrer" aria-label="View Live Website: Night Shift (opens in a new tab)">View Live Website <svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+              <a class="project-link" href="work/night-shift.html" target="_blank" rel="noopener noreferrer" aria-label="View Live Website: Night Shift (opens in a new tab)">View Live Website</a>
             </div>
           </article>
           <article class="project project--build">
             <figure class="project-preview">
-              <img class="project-screen project-screen--desktop" src="assets/preview-plumbline-desktop-640.webp" srcset="assets/preview-plumbline-desktop-640.webp 640w, assets/preview-plumbline-desktop-1280.webp 1280w, assets/preview-plumbline-desktop-1920.webp 1920w" sizes="(max-width: 740px) 75vw, 510px" width="1920" height="1200" alt="Plumbline live demo homepage on desktop" loading="lazy" decoding="async">
-              <img class="project-screen project-screen--mobile" src="assets/preview-plumbline-mobile-320.webp" srcset="assets/preview-plumbline-mobile-320.webp 320w, assets/preview-plumbline-mobile-640.webp 640w, assets/preview-plumbline-mobile-780.webp 780w" sizes="(max-width: 740px) 22vw, 124px" width="780" height="1560" alt="Plumbline live demo homepage on mobile" loading="lazy" decoding="async">
+              <img class="project-screen project-screen--desktop" src="assets/preview-plumbline-desktop-640.webp" srcset="assets/preview-plumbline-desktop-640.webp 640w, assets/preview-plumbline-desktop-1280.webp 1280w, assets/preview-plumbline-desktop-1920.webp 1920w" sizes="(max-width: 760px) 76vw, 40vw" width="1920" height="1200" alt="Plumbline live demo homepage on desktop" loading="lazy" decoding="async">
+              <img class="project-screen project-screen--mobile" src="assets/preview-plumbline-mobile-320.webp" srcset="assets/preview-plumbline-mobile-320.webp 320w, assets/preview-plumbline-mobile-640.webp 640w, assets/preview-plumbline-mobile-780.webp 780w" sizes="(max-width: 760px) 20vw, 10vw" width="780" height="1560" alt="Plumbline live demo homepage on mobile" loading="lazy" decoding="async">
               <figcaption>Desktop <span aria-hidden="true">/</span> Mobile</figcaption>
             </figure>
             <div class="project-body">
@@ -963,7 +955,7 @@
               <h3>Plumbline</h3>
               <span class="project-concept">Concept project</span>
               <p>An industrial site built around job-site photos and a four-mode estimate builder. The questions adapt to grading, drainage, clearing, or excavation.</p>
-              <a class="project-link" href="work/plumbline.html" target="_blank" rel="noopener noreferrer" aria-label="View Live Website: Plumbline (opens in a new tab)">View Live Website <svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+              <a class="project-link" href="work/plumbline.html" target="_blank" rel="noopener noreferrer" aria-label="View Live Website: Plumbline (opens in a new tab)">View Live Website</a>
             </div>
           </article>
         </div>
@@ -1138,7 +1130,7 @@
     <div class="wrap">
       <div class="foot">
         <span>© <span id="y"></span> Jessop Web Design</span>
-        <span class="footer-links plain-top"><a href="#work">Portfolio</a><a href="#contact">Contact</a><a href="#top">Back to top</a></span>
+        <span class="footer-links plain-top"><a href="#work">Portfolio</a><a href="#contact">Contact</a><a href="#top">Back to top</a><button id="site-motion" class="footer-motion" type="button" role="switch" aria-checked="false" aria-label="Background motion" hidden>Motion <span aria-hidden="true">off</span></button></span>
       </div>
     </div>
   </footer>
@@ -1260,80 +1252,7 @@
         submitButton.textContent="Send Request";
       }
     });
-    (() => {
-      if (!window.matchMedia || !window.requestAnimationFrame) return;
-      const motion = matchMedia("(prefers-reduced-motion: no-preference)");
-      const selectors = [
-        [".hero h1, main section:not(.hero) h2, .benefit h3, .step h3, .project h3, .price h3, .price .amt", .43],
-        [".hero .lead, main section:not(.hero) .eyebrow, main section:not(.hero) .sub, .benefit p, .step p, .project p, .price .desc, .price li, .build-note, .about-intro p", .65],
-        [".project-preview", .09]
-      ];
-      const nodes = selectors.flatMap(([selector,min]) =>
-        Array.from(document.querySelectorAll(selector),el => ({el,min,value:""}))
-      );
-      const header = document.querySelector("body > header");
-      const viewport = window.visualViewport;
-      let frame = null;
-      let listening = false;
-      const resize = "ResizeObserver" in window ? new ResizeObserver(queue) : null;
-      const clamp = value => Math.min(1,Math.max(0,value));
-
-      function paint() {
-        frame = null;
-        if (!listening || !motion.matches) return;
-        const height = viewport?.height || document.documentElement.clientHeight;
-        const viewportTop = viewport?.offsetTop || 0;
-        const top = Math.max(viewportTop,header?.getBoundingClientRect().bottom || 0);
-        const bottom = viewportTop + height;
-        const band = Math.max(56,Math.min(155,(bottom - top) * .23));
-
-        // Read geometry first, then write opacity. Never change layout or scroll position.
-        const next = nodes.map(({el,min}) => {
-          const {top:y,bottom:end} = el.getBoundingClientRect();
-          const depth = Math.min(bottom - y,end - top);
-          const t = clamp(depth / band);
-          const eased = t * t * (3 - 2 * t);
-          return t === 1 ? "" : (min + (1 - min) * eased).toFixed(3);
-        });
-        nodes.forEach((item,i) => {
-          if (item.value === next[i]) return;
-          item.value = next[i];
-          if (item.value) item.el.style.setProperty("--jwd-scroll-opacity",item.value);
-          else item.el.style.removeProperty("--jwd-scroll-opacity");
-        });
-      }
-      function queue() {
-        if (listening && frame === null) frame = requestAnimationFrame(paint);
-      }
-      function setMotion() {
-        if (motion.matches === listening) return;
-        listening = motion.matches;
-        const method = listening ? "addEventListener" : "removeEventListener";
-        window[method]("scroll",queue,{passive:true});
-        window[method]("resize",queue,{passive:true});
-        window[method]("pageshow",queue);
-        document[method]("load",queue,true);
-        viewport?.[method]("resize",queue,{passive:true});
-        viewport?.[method]("scroll",queue,{passive:true});
-        if (listening) {
-          const main = document.querySelector("main");
-          if (main) resize?.observe(main);
-          if (header) resize?.observe(header);
-          queue();
-        } else {
-          resize?.disconnect();
-          if (frame !== null) cancelAnimationFrame(frame);
-          frame = null;
-          for (const item of nodes) {
-            item.value = "";
-            item.el.style.removeProperty("--jwd-scroll-opacity");
-          }
-        }
-      }
-      if (motion.addEventListener) motion.addEventListener("change",setMotion);
-      else if (motion.addListener) motion.addListener(setMotion);
-      setMotion();
-    })();
   </script>
+  <script defer src="assets/jwd-systems-start.js"></script>
 </body>
 </html>
