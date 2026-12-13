@@ -787,6 +787,27 @@
       #work .project--landscape figure{border-right:0;border-bottom:1px solid var(--case-outline)}
       #work .project--landscape h3{font-size:35px;margin-top:10px}
     }
+
+    /* Actual live screenshots, framed without altering their layouts. */
+    #work .project .project-preview{position:relative;isolation:isolate;min-height:0;aspect-ratio:1.7;height:auto;align-self:center;width:100%;container-type:inline-size;background:linear-gradient(148deg,var(--case-outline),#101923 86%)}
+    #work .project--landscape .project-preview{align-self:stretch;min-height:100%}
+    #work .project-screen{position:absolute;display:block;height:auto;object-fit:contain;box-sizing:content-box;transform:none}
+    #work .project-screen--desktop{top:50%;left:4%;width:76%;border:1px solid #ccd7df75;border-radius:7px;box-shadow:0 12px 26px #05080cb0;translate:0 -54%}
+    #work .project-screen--mobile{top:50%;right:4%;width:20%;border:3px solid #111923;border-radius:8px;outline:1px solid #ccd7df75;box-shadow:-8px 10px 25px #05080cbd;translate:0 -37%}
+    #work .project-preview figcaption{position:absolute;left:4%;bottom:5%;color:#e1ebee;font:600 10px/1.25 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+    #work .project-preview figcaption span{margin:0 3px;opacity:.75}
+    #work .project-concept{display:inline-block;color:var(--case-accent);border:1px solid var(--case-outline);border-radius:4px;padding:4px 7px;margin:1px 0 11px;font:600 10px/1.25 var(--mono);letter-spacing:.065em;text-transform:uppercase}
+    #work .project p{margin-bottom:18px;max-width:45ch}
+    #work .project-link{width:max-content;max-width:100%;padding:9px 13px;border:1px solid transparent;border-radius:7px;background:var(--case-accent);color:#111c21;text-decoration:none;font-size:.875rem;line-height:1.25;transition:background-color .3s var(--ease),box-shadow .3s var(--ease)}
+    #work .project-link .line-icon{color:inherit}
+    #work .project-link:hover{color:#111c21;background:#f1fff7;box-shadow:0 0 18px #caffec2b}
+    #work .project-link:focus-visible{outline:2px solid #fff;outline-offset:4px}
+    @media(max-width:800px){
+      #work .project:not(.project--landscape){display:flex}
+      #work .project:not(.project--landscape) .project-preview{border-right:0;border-bottom:1px solid var(--case-outline)}
+    }
+    @media(max-width:740px){#work .project--landscape .project-preview{min-height:0}}
+    @media(prefers-reduced-motion:reduce){#work .project-link{transition:none}}
   </style>
 
   <script type="application/ld+json">
@@ -901,33 +922,48 @@
       <div class="wrap">
         <p class="eyebrow">Portfolio / Concept projects</p>
         <h2>See what a site could do for your business.</h2>
-        <p class="sub">Three interactive concept websites for service businesses. Open each demo to explore the galleries and try the tools. These are not commissioned client projects.</p>
+        <p class="sub">Explore three interactive concept websites, shown here on desktop and mobile. These are not commissioned client projects.</p>
         <div class="workGrid">
           <article class="project project--landscape">
-            <figure><img src="assets/ridge-and-root.webp" width="900" height="560" alt="Homepage of the Ridge and Root landscaping concept" loading="lazy" decoding="async"></figure>
+            <figure class="project-preview">
+              <img class="project-screen project-screen--desktop" src="assets/preview-ridge-and-root-desktop-640.webp" srcset="assets/preview-ridge-and-root-desktop-640.webp 640w, assets/preview-ridge-and-root-desktop-1280.webp 1280w, assets/preview-ridge-and-root-desktop-1920.webp 1920w" sizes="(max-width: 740px) 75vw, 620px" width="1920" height="1200" alt="Ridge and Root live demo homepage on desktop" loading="lazy" decoding="async">
+              <img class="project-screen project-screen--mobile" src="assets/preview-ridge-and-root-mobile-320.webp" srcset="assets/preview-ridge-and-root-mobile-320.webp 320w, assets/preview-ridge-and-root-mobile-640.webp 640w, assets/preview-ridge-and-root-mobile-780.webp 780w" sizes="(max-width: 740px) 22vw, 145px" width="780" height="1560" alt="Ridge and Root live demo homepage on mobile" loading="lazy" decoding="async">
+              <figcaption>Desktop <span aria-hidden="true">/</span> Mobile</figcaption>
+            </figure>
             <div class="project-body">
               <span class="project-meta">01 / Landscaping &amp; hardscaping</span>
               <h3>Ridge &amp; Root</h3>
-              <p>An editorial landscape site with a photography gallery, clear service choices, and a project-planning form.</p>
-              <a class="project-link" href="work/ridge-and-root.html" aria-label="Explore the Ridge and Root landscaping concept">Explore the landscape concept</a>
+              <span class="project-concept">Concept project</span>
+              <p>An editorial landscaping site with full-bleed garden photography and a gallery you can browse by keyboard. The project planner turns selected services into a sample brief.</p>
+              <a class="project-link" href="work/ridge-and-root.html" target="_blank" rel="noopener noreferrer" aria-label="View Live Website: Ridge and Root (opens in a new tab)">View Live Website <svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
             </div>
           </article>
           <article class="project project--detail">
-            <figure><img src="assets/night-shift.webp" width="900" height="560" alt="Homepage of the Night Shift premium auto detailing concept" loading="lazy" decoding="async"></figure>
+            <figure class="project-preview">
+              <img class="project-screen project-screen--desktop" src="assets/preview-night-shift-desktop-640.webp" srcset="assets/preview-night-shift-desktop-640.webp 640w, assets/preview-night-shift-desktop-1280.webp 1280w, assets/preview-night-shift-desktop-1920.webp 1920w" sizes="(max-width: 740px) 75vw, 510px" width="1920" height="1200" alt="Night Shift live demo homepage on desktop" loading="lazy" decoding="async">
+              <img class="project-screen project-screen--mobile" src="assets/preview-night-shift-mobile-320.webp" srcset="assets/preview-night-shift-mobile-320.webp 320w, assets/preview-night-shift-mobile-640.webp 640w, assets/preview-night-shift-mobile-780.webp 780w" sizes="(max-width: 740px) 22vw, 124px" width="780" height="1560" alt="Night Shift live demo homepage on mobile" loading="lazy" decoding="async">
+              <figcaption>Desktop <span aria-hidden="true">/</span> Mobile</figcaption>
+            </figure>
             <div class="project-body">
               <span class="project-meta">02 / Premium automotive detailing</span>
               <h3>Night Shift</h3>
-              <p>A premium detailing studio with an interactive photo gallery and a package finder that carries your selection into the sample quote.</p>
-              <a class="project-link" href="work/night-shift.html" aria-label="Explore the Night Shift detailing concept">Try the detailing package finder</a>
+              <span class="project-concept">Concept project</span>
+              <p>A cinematic detailing site with high-contrast photography and a package finder. Pick a treatment and it carries straight into the sample quote.</p>
+              <a class="project-link" href="work/night-shift.html" target="_blank" rel="noopener noreferrer" aria-label="View Live Website: Night Shift (opens in a new tab)">View Live Website <svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
             </div>
           </article>
           <article class="project project--build">
-            <figure><img src="assets/plumbline.webp" width="900" height="560" alt="Homepage of the Plumbline construction and excavation concept" loading="lazy" decoding="async"></figure>
+            <figure class="project-preview">
+              <img class="project-screen project-screen--desktop" src="assets/preview-plumbline-desktop-640.webp" srcset="assets/preview-plumbline-desktop-640.webp 640w, assets/preview-plumbline-desktop-1280.webp 1280w, assets/preview-plumbline-desktop-1920.webp 1920w" sizes="(max-width: 740px) 75vw, 510px" width="1920" height="1200" alt="Plumbline live demo homepage on desktop" loading="lazy" decoding="async">
+              <img class="project-screen project-screen--mobile" src="assets/preview-plumbline-mobile-320.webp" srcset="assets/preview-plumbline-mobile-320.webp 320w, assets/preview-plumbline-mobile-640.webp 640w, assets/preview-plumbline-mobile-780.webp 780w" sizes="(max-width: 740px) 22vw, 124px" width="780" height="1560" alt="Plumbline live demo homepage on mobile" loading="lazy" decoding="async">
+              <figcaption>Desktop <span aria-hidden="true">/</span> Mobile</figcaption>
+            </figure>
             <div class="project-body">
               <span class="project-meta">03 / Construction &amp; excavation</span>
               <h3>Plumbline</h3>
-              <p>A photo-led sitework company with an interactive estimator that adapts to grading, drainage, clearing, and excavation.</p>
-              <a class="project-link" href="work/plumbline.html" aria-label="Explore the Plumbline construction concept">Try the construction estimate builder</a>
+              <span class="project-concept">Concept project</span>
+              <p>An industrial site built around job-site photos and a four-mode estimate builder. The questions adapt to grading, drainage, clearing, or excavation.</p>
+              <a class="project-link" href="work/plumbline.html" target="_blank" rel="noopener noreferrer" aria-label="View Live Website: Plumbline (opens in a new tab)">View Live Website <svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
             </div>
           </article>
         </div>
@@ -1230,7 +1266,7 @@
       const selectors = [
         [".hero h1, main section:not(.hero) h2, .benefit h3, .step h3, .project h3, .price h3, .price .amt", .43],
         [".hero .lead, main section:not(.hero) .eyebrow, main section:not(.hero) .sub, .benefit p, .step p, .project p, .price .desc, .price li, .build-note, .about-intro p", .65],
-        [".project figure > img", .09]
+        [".project-preview", .09]
       ];
       const nodes = selectors.flatMap(([selector,min]) =>
         Array.from(document.querySelectorAll(selector),el => ({el,min,value:""}))
