@@ -759,6 +759,34 @@
       .footer-links{font-size:13px}
     }
     @media(max-width:300px){.brand-name{white-space:normal}}
+    /* A featured case study and two distinct supporting compositions. */
+    #work .workGrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+    #work .project{--case-accent:#85ede0;--case-outline:#385762;background:#111e29;border-color:var(--case-outline)}
+    #work .project figure{background:#172633;border-color:var(--case-outline)}
+    #work .project-body{gap:0;padding:clamp(17px,2.65vw,35px)}
+    #work .project-meta{color:var(--case-accent)}
+    #work .project p{max-width:38ch}
+    #work .project-link{color:var(--case-accent);min-height:44px;margin-top:auto}
+    #work .project-link:hover{color:#eaffe9}
+    #work .project--landscape{
+      grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);
+      --case-accent:#d9eca6;--case-outline:#425242;background:#16231e;
+    }
+    #work .project--landscape figure{aspect-ratio:1.65;border-bottom:0;border-right:1px solid var(--case-outline)}
+    #work .project--landscape h3{font:500 clamp(31px,4vw,56px)/1 Georgia,serif;letter-spacing:-.045em;margin:15px 0 12px}
+    #work .project--landscape p{margin-bottom:17px}
+    #work .project--detail{--case-accent:#e3b9ff;--case-outline:#58426e;background:#20192b}
+    #work .project--detail figure{aspect-ratio:1.87}
+    #work .project--detail h3{font:800 clamp(20px,2.6vw,34px)/1 var(--display);letter-spacing:-.055em;text-transform:uppercase}
+    #work .project--build{--case-accent:#ffcd89;--case-outline:#575649;background:#1c241f;border-radius:3px}
+    #work .project--build figure{aspect-ratio:1.87}
+    #work .project--build h3{font:700 clamp(20px,2.4vw,31px)/1 var(--mono);letter-spacing:-.065em}
+    @media(max-width:740px){
+      #work .workGrid{grid-template-columns:minmax(0,1fr);gap:15px}
+      #work .project--landscape{display:flex}
+      #work .project--landscape figure{border-right:0;border-bottom:1px solid var(--case-outline)}
+      #work .project--landscape h3{font-size:35px;margin-top:10px}
+    }
   </style>
 
   <script type="application/ld+json">
@@ -873,19 +901,34 @@
       <div class="wrap">
         <p class="eyebrow">Portfolio / Concept projects</p>
         <h2>See what a site could do for your business.</h2>
-        <p class="sub">Three independent design studies. These are interactive concept projects, not commissioned client work.</p>
+        <p class="sub">Three interactive concept websites for service businesses. Open each demo to explore the galleries and try the tools. These are not commissioned client projects.</p>
         <div class="workGrid">
-          <article class="project">
-            <figure><img src="assets/ridge-and-root.webp" width="760" height="456" alt="Ridge & Root concept, an olive and cream landscape website with an illustrated yard" loading="lazy" decoding="async"></figure>
-            <div class="project-body"><span class="project-meta">01 / Landscaping &amp; hardscaping</span><h3>Ridge &amp; Root</h3><p>A landscape site with a before-and-after yard comparison and a quote path for outdoor projects.</p><a class="project-link" href="work/ridge-and-root.html" aria-label="Explore the Ridge and Root concept">Explore concept <svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+          <article class="project project--landscape">
+            <figure><img src="assets/ridge-and-root.webp" width="900" height="560" alt="Homepage of the Ridge and Root landscaping concept" loading="lazy" decoding="async"></figure>
+            <div class="project-body">
+              <span class="project-meta">01 / Landscaping &amp; hardscaping</span>
+              <h3>Ridge &amp; Root</h3>
+              <p>An editorial landscape site with a photography gallery, clear service choices, and a project-planning form.</p>
+              <a class="project-link" href="work/ridge-and-root.html" aria-label="Explore the Ridge and Root landscaping concept">Explore the landscape concept</a>
+            </div>
           </article>
-          <article class="project">
-            <figure><img src="assets/night-shift.webp" width="760" height="456" alt="Night Shift concept, a black and violet detailing website with a coupe illustration" loading="lazy" decoding="async"></figure>
-            <div class="project-body"><span class="project-meta">02 / Premium automotive detailing</span><h3>Night Shift</h3><p>A detailing site with a package finder that preselects the right option in the quote form.</p><a class="project-link" href="work/night-shift.html" aria-label="Explore the Night Shift concept">Explore concept <svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+          <article class="project project--detail">
+            <figure><img src="assets/night-shift.webp" width="900" height="560" alt="Homepage of the Night Shift premium auto detailing concept" loading="lazy" decoding="async"></figure>
+            <div class="project-body">
+              <span class="project-meta">02 / Premium automotive detailing</span>
+              <h3>Night Shift</h3>
+              <p>A premium detailing studio with an interactive photo gallery and a package finder that carries your selection into the sample quote.</p>
+              <a class="project-link" href="work/night-shift.html" aria-label="Explore the Night Shift detailing concept">Try the detailing package finder</a>
+            </div>
           </article>
-          <article class="project">
-            <figure><img src="assets/plumbline.webp" width="760" height="456" alt="Plumbline concept, a blueprint-inspired construction and excavation website" loading="lazy" decoding="async"></figure>
-            <div class="project-body"><span class="project-meta">03 / Construction &amp; excavation</span><h3>Plumbline</h3><p>A construction and site-work concept that adapts the estimate form to excavation, grading and access needs.</p><a class="project-link" href="work/plumbline.html" aria-label="Explore the Plumbline concept">Explore concept <svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+          <article class="project project--build">
+            <figure><img src="assets/plumbline.webp" width="900" height="560" alt="Homepage of the Plumbline construction and excavation concept" loading="lazy" decoding="async"></figure>
+            <div class="project-body">
+              <span class="project-meta">03 / Construction &amp; excavation</span>
+              <h3>Plumbline</h3>
+              <p>A photo-led sitework company with an interactive estimator that adapts to grading, drainage, clearing, and excavation.</p>
+              <a class="project-link" href="work/plumbline.html" aria-label="Explore the Plumbline construction concept">Try the construction estimate builder</a>
+            </div>
           </article>
         </div>
       </div>
