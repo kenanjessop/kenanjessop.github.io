@@ -7,10 +7,10 @@
   <meta name="color-scheme" content="dark light" />
   <meta name="robots" content="index,follow" />
 
-  <title>Jessop Web Design | Custom Websites Built With Intention</title>
+  <title>Jessop Web Design | Custom Websites for Service Businesses</title>
   <meta
     name="description"
-    content="Jessop Web Design builds premium, fast, mobile-first websites for service businesses and growing brands. Custom-coded. Clean design. Real support."
+    content="Based in Churchville, Virginia, Kenan Jessop builds custom, mobile-friendly websites for service businesses nationwide. Request a free personalized homepage preview."
   />
 
   <link rel="canonical" href="https://jessopwebdesign.com/" />
@@ -18,7 +18,7 @@
   <meta property="og:title" content="Jessop Web Design" />
   <meta
     property="og:description"
-    content="Premium, fast websites built by hand. No templates, no shortcuts."
+    content="Custom websites for service businesses. Built by hand in Churchville, VA. Request a free, no-obligation preview."
   />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://jessopwebdesign.com/" />
@@ -30,13 +30,12 @@
   <meta name="twitter:title" content="Jessop Web Design" />
   <meta
     name="twitter:description"
-    content="Premium, fast websites built by hand. No templates, no shortcuts."
+    content="Custom websites for service businesses. Built by hand in Churchville, VA. Request a free, no-obligation preview."
   />
   <meta name="twitter:image" content="https://jessopwebdesign.com/og-image-v2.png" />
 
-  <link rel="icon" type="image/png" href="/favicon.png" />
-  <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png" />
-  <link rel="shortcut icon" href="/favicon.png" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="shortcut icon" href="favicon.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -607,6 +606,159 @@
       html{scroll-behavior:auto}
       *{transition:none !important; animation:none !important}
     }
+    :root{--bg:#0a111a;--bg2:#0e1721;--soft:#a8b5bf;--muted:#bac5cd;--line:#283945;--surface:#111d28;--r:12px;--r2:16px;--focus:#7cf4e1}
+    html{scroll-padding-top:83px}
+    body{background:radial-gradient(970px 525px at 85% -11%,#113129 0%,transparent 67%),var(--bg);overflow-x:visible}
+    [id]{scroll-margin-top:12px}
+    header{background:rgba(10,17,26,.96);border-bottom:1px solid #263843}
+    .nav{padding:7px 0;min-height:66px;gap:18px}
+    .brand{font-size:1rem;gap:9px;letter-spacing:-.02em}
+    .brand .mark{width:67px;height:34px;filter:none}
+    .brand-name{white-space:nowrap}
+    .brand small{font-size:9px;letter-spacing:.08em}
+    nav{gap:2px}
+    nav a{padding:8px 9px;font-size:13px;white-space:nowrap}
+    .nav .primary{padding:10px 13px;white-space:nowrap}
+    .hamburger{flex:0 0 auto;border-radius:9px}
+    .line-icon{width:18px;height:18px;color:var(--pine);flex:none;display:inline-block;vertical-align:middle}
+    .hamburger .line-icon{color:inherit;width:22px;height:22px}
+    .nav a:focus-visible,:focus-visible{outline:2px solid var(--focus);outline-offset:4px}
+    .mobileMenu{max-height:calc(100dvh - 68px);overflow-y:auto;overscroll-behavior:contain}
+    .mobileMenu a{border-radius:8px}
+    .btn{border-radius:9px}
+    .btn.primary{background:#5de5d2;color:#06211d;border-color:#79e9d9;box-shadow:none}
+    .btn.primary:hover{background:#9af2e4;color:#081d1a}
+    .btn:hover,.btn:focus-visible{border-color:#74d6c9}
+    .kicker{padding:0;border:0;background:transparent;color:#a9dad4}
+    .dot{width:7px;height:7px;box-shadow:none}
+    h1{letter-spacing:-.05em;line-height:1.03;max-width:13ch;text-wrap:balance}
+    h2{line-height:1.12;letter-spacing:-.033em;text-wrap:balance}
+    .hero{padding:72px 0 64px}
+    .heroGrid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:clamp(24px,5vw,70px)}
+    .lead{max-width:48ch;font-size:clamp(16px,1.5vw,19px)}
+    .preview-note{color:var(--soft);font-size:14px;margin:12px 0 0}
+    .metaRow{margin-top:25px;gap:10px 18px;letter-spacing:0;text-transform:none}
+    .chip{padding:0;border:0;border-radius:0;background:none;gap:6px}
+    .chip b{font-weight:600;color:#d7e2e6;font-size:12px}
+    .mock{position:relative;background:#111e28;border:1px solid #3b5662;border-radius:14px;overflow:hidden;box-shadow:0 28px 70px #061017b3}
+    .mock-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 15px;border-bottom:1px solid #304652;color:#b4c4c9;font:600 10px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+    .window-dots{display:flex;gap:5px}
+    .window-dots i{width:6px;height:6px;background:#647780;border-radius:50%}
+    .window-dots i:first-child{background:#6be2d0}
+    .mock-body{padding:clamp(20px,3vw,38px);background:linear-gradient(140deg,#14252c,#172834 70%)}
+    .mock-label,.eyebrow{color:#77e6d5;font:600 11px var(--mono);letter-spacing:.13em;text-transform:uppercase}
+    .mock-body strong{display:block;margin:9px 0 13px;font:700 clamp(23px,3vw,38px)/1.11 var(--display);letter-spacing:-.05em;max-width:12ch}
+    .mock-art{display:block;width:100%;height:auto;aspect-ratio:2.25;margin-top:20px}
+    .mock-base{display:grid;grid-template-columns:repeat(3,1fr);padding:12px 15px;gap:6px;color:#b7c6cd;font-size:11px;border-top:1px solid #304652}
+    main section{padding:64px 0}
+    main section.hero{padding:72px 0 64px}
+    #services,#process,#faq{border-top:1px solid #243640}
+    .eyebrow{margin:0 0 9px}
+    .sub{max-width:64ch}
+    .benefits,.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:28px}
+    .benefit,.step{padding:17px 0 0;border-top:1px solid #37505a}
+    .benefit h3,.step h3{margin:10px 0 5px;font-size:20px;font-family:var(--display)}
+    .benefit p,.step p{margin:0;color:var(--muted)}
+    .build-note{margin:27px 0 0;padding:16px 0;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+    .build-note strong{color:#e7f2f3}
+    #work{background:#0d1923;border-block:1px solid #263b46}
+    .workGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:29px}
+    .project{min-width:0;background:#101e29;border:1px solid #2d4652;border-radius:13px;overflow:hidden;display:flex;flex-direction:column}
+    .project figure{margin:0;aspect-ratio:1.67;overflow:hidden;background:#203342;border-bottom:1px solid #2d4652}
+    .project img{width:100%;height:100%;object-fit:cover;transition:transform .4s var(--ease)}
+    .project:hover img{transform:scale(1.025)}
+    .project-body{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:18px}
+    .project-meta{color:#a8cfce;font:600 10px var(--mono);letter-spacing:.055em;text-transform:uppercase}
+    .project h3{font:700 20px/1.2 var(--display);margin:8px 0}
+    .project p{color:var(--muted);margin:0 0 13px;font-size:14px}
+    .project-link,.direct-link{display:inline-flex;align-items:center;gap:7px;padding:6px 0;color:#85ede0;text-decoration:underline;text-underline-offset:4px;font-weight:700;overflow-wrap:anywhere}
+    .project-link{margin-top:auto}
+    .project-link:hover,.direct-link:hover{color:#d9fff9}
+    .project-link .line-icon{width:14px;height:14px}
+    .step-num{font:600 13px var(--mono);letter-spacing:.1em;color:#85ede0}
+    .price,.panel{background:#101c27;border-color:#304650;box-shadow:none}
+    .price.featured{background:#142b2c;border-color:#497e78}
+    .priceGrid .price{display:flex;flex-direction:column}.price .btn{margin-top:auto}.price ul{margin-bottom:16px}
+    #about{background:#0d1923;border-block:1px solid #263b46}
+    .about-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(20px,5vw,76px);align-items:start}
+    .about-intro p:not(.eyebrow){color:var(--muted);margin:0 0 14px;font-size:16px}
+    .about-intro p:first-child{color:#e6f1f3;font-size:19px}
+    details{border:0;border-bottom:1px solid #344b56;background:transparent;box-shadow:none;border-radius:0;padding:14px 0;margin:0}
+    #contact{border-top:1px solid #2d414d}
+    .contactGrid{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:28px}
+    .contact-intro{padding:3px 0;min-width:0}
+    .contact-intro h3{font-family:var(--display);margin:0 0 8px}
+    .contact-intro p{color:var(--muted)}
+    .panel.form-panel{padding:clamp(16px,3vw,29px)}
+    .form-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    .form-two>div{min-width:0}
+    input,textarea,select{width:100%;min-height:46px;padding:11px 12px;border-radius:8px;background:#0c1721;border:1px solid #526974;color:#f1f7f8;font:inherit}
+    input::placeholder,textarea::placeholder{color:#acbbc4}
+    input:focus,textarea:focus,select:focus,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--focus);outline-offset:2px;background:#0c1721;border-color:#81cfc5}
+    input[aria-invalid=true],textarea[aria-invalid=true]{border-color:#faad9e}
+    select{color-scheme:dark}
+    label{font-size:14px;color:#d9e5e7;font-weight:600}
+    textarea{min-height:112px}
+    .fine{font-size:13px;line-height:1.45;margin:0;color:#bac8cf}
+    .form-status:not(:empty){padding:11px;border-radius:8px;background:#183338;color:#b8fff4;margin:0}
+    .form-error:not(:empty){padding:11px;border-radius:8px;background:#3b292a;color:#ffd1c7;margin:0}
+    .field-error:not(:empty){color:#ffbdae;font-size:13px;margin:6px 0 0}
+    [aria-busy=true] button{opacity:.73;cursor:wait}
+    .footer-links{display:flex;gap:12px;flex-wrap:wrap}
+    .plain-top a{text-decoration:underline;text-underline-offset:3px}
+    /* Scroll changes opacity only. Text and controls remain usable without JS. */
+    @media(prefers-reduced-motion:no-preference){
+      :root{--reveal-ease:cubic-bezier(.22,.74,.26,1)}
+      [style*="--jwd-scroll-opacity"]{opacity:var(--jwd-scroll-opacity,1)}
+      @media(hover:hover) and (pointer:fine){
+        .btn{transition:transform .6s var(--reveal-ease),color .6s var(--reveal-ease),background-color .6s var(--reveal-ease),border-color .6s var(--reveal-ease)}
+        .project img{transition:transform .68s var(--reveal-ease)}
+        .project-link,.direct-link{transition:color .6s var(--reveal-ease)}
+        .project-link .line-icon{transition:transform .6s var(--reveal-ease)}
+        .project-link:hover .line-icon{transform:translateX(2px)}
+      }
+      @media(hover:none), (pointer:coarse){
+        .btn,.card,.project img{transition:none}
+        .btn:hover,.card:hover,.project:hover img{transform:none}
+      }
+    }
+    @media(prefers-reduced-motion:reduce){
+      .btn:hover,.card:hover,.project:hover img{transform:none}
+    }
+    @media(max-width:1000px){
+      html{scroll-padding-top:69px}
+      .nav{min-height:57px;padding:5px 0;gap:10px}
+      .brand .mark{width:63px;height:32px}
+      .brand small{display:none}
+      nav.primary-nav{display:none}
+      .hamburger{display:inline-flex;align-items:center;justify-content:center}
+      .portfolioNav,nav.mobileMenu{display:block}
+    }
+    @media(min-width:1001px){
+      nav.mobileMenu{display:none}
+    }
+    @media(max-width:800px){
+      main section,main section.hero{padding:47px 0}
+      main section.hero{padding-top:39px}
+      .heroGrid,.about-grid,.contactGrid{grid-template-columns:minmax(0,1fr)}
+      .mock{max-width:560px}
+      .benefits,.steps,.workGrid{gap:14px}
+      .workGrid{grid-template-columns:minmax(0,1fr)}
+      .project{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr)}
+      .project figure{height:100%;border-bottom:0;border-right:1px solid #2d4652}
+    }
+    @media(max-width:560px){
+      .nav .nav-cta{display:none}
+      .brand-name{font-size:clamp(.87rem,4vw,1.01rem)}
+      .heroActions{gap:8px}
+      .heroActions .btn.primary{flex-basis:auto}
+      .benefits,.steps,.form-two{grid-template-columns:minmax(0,1fr)}
+      .workGrid .project{display:flex}
+      .project figure{border-right:0;border-bottom:1px solid #2d4652}
+      .mock-body{padding:19px}
+      .footer-links{font-size:13px}
+    }
+    @media(max-width:300px){.brand-name{white-space:normal}}
   </style>
 
   <script type="application/ld+json">
@@ -619,11 +771,12 @@
     "email": "jessopwebdesign@gmail.com",
     "address": {
       "@type": "PostalAddress",
-      "addressLocality": "Beckley",
-      "addressRegion": "WV",
+      "addressLocality": "Churchville",
+      "addressRegion": "VA",
       "addressCountry": "US"
     },
     "areaServed": "US",
+    "founder": {"@type":"Person","name":"Kenan Jessop"},
     "description": "Custom-coded, fast, mobile-first websites for service businesses and growing brands."
   }
   </script>
@@ -636,188 +789,118 @@
     <div class="wrap">
       <div class="nav">
         <a class="brand" href="#top" aria-label="Jessop Web Design home">
-          <img
-            src="jwd-logo.png"
-            class="mark"
-            alt="Jessop Web Design logo"
-            width="60"
-            height="60"
-            decoding="async"
-          />
-          <span>Jessop Web Design<small>Clean websites • Real results</small></span>
+          <img class="mark" src="assets/jwd-mark.webp" width="67" height="34" alt="" fetchpriority="high">
+          <span><span class="brand-name">Jessop Web Design</span><small>Independent web design</small></span>
         </a>
-
-        <nav aria-label="Primary">
-          <a href="#services">Services</a>
-          <a href="#process">Process</a>
-          <a href="#pricing">Pricing</a>
-          <a href="#faq">FAQ</a>
-          <a href="#contact">Contact</a>
+        <nav class="primary-nav" aria-label="Primary">
+          <a href="#services">Services</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#contact">Contact</a>
         </nav>
-
         <div class="actions">
-          <button
-            class="hamburger"
-            id="menuBtn"
-            type="button"
-            aria-expanded="false"
-            aria-controls="mobileMenu"
-            aria-label="Open menu"
-          >
-            ☰
-          </button>
-          <a class="btn ghost" href="#pricing">Pricing</a>
-          <a class="btn primary" href="#contact">Start a Project</a>
+          <a class="btn primary nav-cta" href="#contact" data-intent="Free website preview">Free Preview</a>
+          <button id="menuBtn" class="hamburger" type="button" aria-controls="mobileMenu" aria-expanded="false" aria-label="Open menu" hidden><svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
         </div>
       </div>
-
-      <div
-        class="mobileMenu"
-        id="mobileMenu"
-        aria-label="Mobile menu"
-        aria-hidden="true"
-        hidden
-      >
-        <a href="#services">Services</a>
-        <a href="#process">Process</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#faq">FAQ</a>
-        <a href="#contact">Contact</a>
-        <a class="btn primary" href="#contact">Start a Project</a>
-      </div>
+      <nav id="mobileMenu" class="mobileMenu" aria-label="Mobile" hidden>
+        <a href="#services">Services</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#contact">Contact</a>
+        <a class="btn primary" href="#contact" data-intent="Free website preview">Get a Free Website Preview</a>
+      </nav>
+      <noscript><style>@media(max-width:1000px){.no-script-nav{display:flex!important;gap:8px;flex-wrap:wrap;margin-bottom:8px}}</style>
+        <nav class="no-script-nav" aria-label="Section links" hidden><a href="#services">Services</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+      </noscript>
     </div>
   </header>
-
-  <main id="main">
-    <section class="hero" id="top">
-      <div class="wrap">
-        <div class="heroGrid">
-          <div>
-            <div class="kicker"><span class="dot"></span> Custom-coded • no templates</div>
-            <h1>Websites that feel established the moment they load.</h1>
-            <p class="lead">
-              Premium, fast, mobile-first sites for service businesses and growing brands. Clean structure,
-              modern design, real support, built by hand.
-            </p>
-
-            <div class="heroActions">
-              <a class="btn primary" href="#contact">Get a Quote</a>
-              <a class="btn" href="#services">What I Build</a>
-              <a class="btn" href="#pricing">See Pricing</a>
-            </div>
-
-            <div class="metaRow" aria-label="Highlights">
-              <span class="chip">⚡ <b>Fast load speed</b></span>
-              <span class="chip">📱 <b>Mobile-first</b></span>
-              <span class="chip">🧼 <b>Clean design</b></span>
-              <span class="chip">🧰 <b>Real support</b></span>
-            </div>
+  <main id="main" tabindex="-1">
+    <section class="hero" id="top" aria-labelledby="mainTitle">
+      <div class="wrap heroGrid">
+        <div>
+          <div class="kicker"><span class="dot" aria-hidden="true"></span> Custom-coded · no templates</div>
+          <h1 id="mainTitle">Websites that feel established the moment they load.</h1>
+          <p class="lead">Custom websites that help service businesses look credible, show their work, and make it easy for customers to call or request a quote.</p>
+          <div class="heroActions">
+            <a class="btn primary" href="#contact" data-intent="Free website preview">Get a Free Website Preview</a>
+            <a class="btn" href="#work">Explore the Work</a>
           </div>
-
-          <aside class="heroCard" aria-label="Project snapshot">
-            <div class="heroCardInner">
-              <div class="miniTitle">
-                <h3>What you get</h3>
-                <span class="badge">Launch-ready</span>
-              </div>
-
-              <div class="stack">
-                <div class="stat"><span>Custom professional design</span><i>No templates</i></div>
-                <div class="stat"><span>Fast and smooth on all devices</span><i>Mobile-first</i></div>
-                <div class="stat"><span>Built to be found on Google</span><i>SEO ready</i></div>
-                <div class="stat"><span>Simple way for customers to contact you</span><i>Email contact</i></div>
-              </div>
-
-              <p class="note">Clean, fast, and built to make customers feel confident in your business.</p>
-            </div>
-          </aside>
+          <p class="preview-note">A personalized homepage concept for your business. No payment or obligation.</p>
+          <div class="metaRow" aria-label="Website highlights">
+            <span class="chip"><svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M10 18h4"/></svg><b>Built for phones</b></span>
+            <span class="chip"><svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><b>Search-friendly</b></span>
+            <span class="chip"><svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-5 6 5 6m8-12 5 6-5 6m-3-14-2 16"/></svg><b>Hand-coded</b></span>
+          </div>
+        </div>
+        <div class="mock" aria-hidden="true">
+          <div class="mock-top"><span class="window-dots"><i></i><i></i><i></i></span><span>Jessop Web Design</span></div>
+          <div class="mock-body">
+            <span class="mock-label">Custom development / Churchville, VA</span>
+            <strong>Show the work. Make the next step clear.</strong>
+            <svg class="mock-art" viewBox="0 0 420 174" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs><pattern id="guide" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0v16" stroke="#426775" stroke-width=".7" opacity=".52"/></pattern></defs>
+              <path d="M1 1h418v172H1z" fill="url(#guide)" stroke="#41616e"/>
+              <rect x="25" y="23" width="266" height="126" rx="8" fill="#142733" stroke="#86d2c9" stroke-width="1.4"/>
+              <path d="M26 46h264" stroke="#426775"/>
+              <circle cx="41" cy="35" r="2.5" fill="#63dfd0"/>
+              <circle cx="51" cy="35" r="2.5" fill="#75949a"/>
+              <circle cx="61" cy="35" r="2.5" fill="#75949a"/>
+              <path d="M44 67h107m-107 12h80m-80 16h94m-94 8h64" stroke="#719198" stroke-width="3" stroke-linecap="round"/>
+              <rect x="44" y="117" width="58" height="13" rx="3" fill="#62dacc"/>
+              <rect x="171" y="64" width="98" height="66" rx="4" fill="#284650"/>
+              <path d="m177 118 22-26 15 17 17-24 31 35" stroke="#83dfd3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="253" y="45" width="83" height="117" rx="10" fill="#112530" stroke="#97e5d9" stroke-width="1.5"/>
+              <path d="M277 56h34m-45 15h45m-45 8h34" stroke="#809fa5" stroke-width="2.5" stroke-linecap="round"/>
+              <rect x="266" y="89" width="56" height="32" rx="4" fill="#294951"/>
+              <path d="m271 114 11-11 8 6 10-13 15 18" stroke="#83dfd3" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="266" y="130" width="37" height="10" rx="3" fill="#62dacc"/>
+              <path d="M353 84h30m-15-15v30m-15 36h30" stroke="#637d86" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="mock-base"><span>01 / Design</span><span>02 / Build</span><span>03 / Launch</span></div>
         </div>
       </div>
     </section>
-
     <section id="services">
       <div class="wrap">
-        <div class="sectionHead">
-          <div>
-            <h2>Built for businesses that care about reputation.</h2>
-            <p class="sub">If customers have to trust you before they call, your website should reflect it.</p>
-          </div>
-          <a class="btn" href="#contact">Let’s talk</a>
+        <p class="eyebrow">Services</p>
+        <h2>Make it easy to trust you.</h2>
+        <p class="sub">A good site should answer the questions customers ask before they reach out: what you do, where you work, and how to get a quote.</p>
+        <div class="benefits">
+          <article class="benefit"><svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-3 7-9V5l-7-3-7 3v8c0 6 7 9 7 9Z"/><path d="m9 12 2 2 4-4"/></svg><h3>Show why you’re the right fit</h3><p>Put your services, real project photos, and service area where people can find them.</p></article>
+          <article class="benefit"><svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><h3>Turn visits into inquiries</h3><p>Give visitors a clear way to call or request an estimate, especially from their phones.</p></article>
+          <article class="benefit"><svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><h3>Help customers find you</h3><p>Clear service pages and search-friendly structure help explain what you offer and where you work.</p></article>
         </div>
-
-        <div class="grid3">
-          <div class="card">
-            <h3>Custom design</h3>
-            <p>No templates. Built around your services and your customers.</p>
-            <div class="pillRow">
-              <span class="pill">trust</span>
-              <span class="pill">clarity</span>
-              <span class="pill">premium</span>
-            </div>
-          </div>
-
-          <div class="card">
-            <h3>Fast + mobile-first</h3>
-            <p>Lightweight code that loads quickly and looks sharp on phones.</p>
-            <div class="pillRow">
-              <span class="pill">speed</span>
-              <span class="pill">mobile</span>
-              <span class="pill">clean</span>
-            </div>
-          </div>
-
-          <div class="card">
-            <h3>Real support</h3>
-            <p>Need edits later? You can reach me directly.</p>
-            <div class="pillRow">
-              <span class="pill">updates</span>
-              <span class="pill">help</span>
-              <span class="pill">reliable</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="split">
-          <div class="panel">
-            <h3>What I build</h3>
-            <ul class="list">
-              <li>One-page sites that look premium and convert</li>
-              <li>Multi-page business sites with service, about, and contact pages</li>
-              <li>Landing pages for ads or promotions</li>
-              <li>Redesigns, cleanup, speed improvements, and structure upgrades</li>
-            </ul>
-          </div>
-
-          <div class="panel">
-            <h3>Why not a cheap builder?</h3>
-            <ul class="list">
-              <li>Generic layouts do not reflect your brand</li>
-              <li>Extra bloat slows the site down</li>
-              <li>Structure and SEO are harder to control</li>
-              <li>You stay locked into their platform</li>
-            </ul>
-          </div>
+        <p class="build-note"><strong>What I build:</strong> One-page sites, multi-page business websites, landing pages, and redesigns.</p>
+      </div>
+    </section>
+    <section id="work">
+      <div class="wrap">
+        <p class="eyebrow">Portfolio / Concept projects</p>
+        <h2>See what a site could do for your business.</h2>
+        <p class="sub">Three independent design studies. These are interactive concept projects, not commissioned client work.</p>
+        <div class="workGrid">
+          <article class="project">
+            <figure><img src="assets/ridge-and-root.webp" width="760" height="456" alt="Ridge & Root concept, an olive and cream landscape website with an illustrated yard" loading="lazy" decoding="async"></figure>
+            <div class="project-body"><span class="project-meta">01 / Landscaping &amp; hardscaping</span><h3>Ridge &amp; Root</h3><p>A landscape site with a before-and-after yard comparison and a quote path for outdoor projects.</p><a class="project-link" href="work/ridge-and-root.html" aria-label="Explore the Ridge and Root concept">Explore concept <svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+          </article>
+          <article class="project">
+            <figure><img src="assets/night-shift.webp" width="760" height="456" alt="Night Shift concept, a black and violet detailing website with a coupe illustration" loading="lazy" decoding="async"></figure>
+            <div class="project-body"><span class="project-meta">02 / Premium automotive detailing</span><h3>Night Shift</h3><p>A detailing site with a package finder that preselects the right option in the quote form.</p><a class="project-link" href="work/night-shift.html" aria-label="Explore the Night Shift concept">Explore concept <svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+          </article>
+          <article class="project">
+            <figure><img src="assets/plumbline.webp" width="760" height="456" alt="Plumbline concept, a blueprint-inspired construction and excavation website" loading="lazy" decoding="async"></figure>
+            <div class="project-body"><span class="project-meta">03 / Construction &amp; excavation</span><h3>Plumbline</h3><p>A construction and site-work concept that adapts the estimate form to excavation, grading and access needs.</p><a class="project-link" href="work/plumbline.html" aria-label="Explore the Plumbline concept">Explore concept <svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></div>
+          </article>
         </div>
       </div>
     </section>
-
     <section id="process">
       <div class="wrap">
-        <div class="sectionHead">
-          <div>
-            <h2>Simple process. No chaos.</h2>
-            <p class="sub">Clear steps, quick turnaround, and you always know what’s next.</p>
-          </div>
-        </div>
-
-        <div class="grid3">
-          <div class="card"><h3>1. Quick call</h3><p>Goals, pages, vibe, and timeline.</p></div>
-          <div class="card"><h3>2. Design + build</h3><p>Premium layout, clean copy, modern structure.</p></div>
-          <div class="card"><h3>3. Launch + support</h3><p>Go live, then refine and expand as you grow.</p></div>
+        <p class="eyebrow">How it works</p>
+        <h2>Know what happens before you commit.</h2>
+        <div class="steps">
+          <article class="step"><span class="step-num">01 / PREVIEW</span><h3>See a direction</h3><p>Tell me about your business. I’ll show you a personalized homepage concept at no cost.</p></article>
+          <article class="step"><span class="step-num">02 / BUILD</span><h3>Agree on scope</h3><p>If you want to move forward, we’ll settle the pages, price, and timeline before I write the site.</p></article>
+          <article class="step"><span class="step-num">03 / LAUNCH</span><h3>Review and go live</h3><p>You’ll have a chance to review the build. After launch, you can reach me directly for updates.</p></article>
         </div>
       </div>
     </section>
-
     <section id="pricing">
       <div class="wrap">
         <div class="sectionHead">
@@ -839,7 +922,7 @@
               <li>Contact form setup</li>
               <li>Basic SEO setup</li>
             </ul>
-            <a class="btn" href="#contact">Choose Starter</a>
+            <a class="btn" href="#contact" data-intent="Project quote" data-package="Starter">Choose Starter</a>
           </div>
 
           <div class="price featured">
@@ -853,7 +936,7 @@
               <li>Performance optimization</li>
               <li>Easy future expansion</li>
             </ul>
-            <a class="btn primary" href="#contact">Choose Business</a>
+            <a class="btn primary" href="#contact" data-intent="Project quote" data-package="Business">Choose Business</a>
           </div>
 
           <div class="price">
@@ -867,7 +950,7 @@
               <li>Speed and mobile improvements</li>
               <li>Content cleanup if needed</li>
             </ul>
-            <a class="btn" href="#contact">Choose Redesign</a>
+            <a class="btn" href="#contact" data-intent="Project quote" data-package="Redesign">Choose Redesign</a>
           </div>
         </div>
 
@@ -875,6 +958,16 @@
       </div>
     </section>
 
+    <section id="about">
+      <div class="wrap about-grid">
+        <div><p class="eyebrow">About Jessop Web Design</p><h2>Meet Kenan Jessop.</h2></div>
+        <div class="about-intro">
+          <p>I’m the independent owner and developer behind Jessop Web Design, based in Churchville, Virginia. When you reach out, you’re talking to the person who will build your site.</p>
+          <p>I write the code myself and build around how your business works. I pay attention to the details people notice on a phone: text that’s easy to read, project photos that load quickly, and a clear way to reach you.</p>
+          <a class="direct-link" href="#contact" data-intent="Project quote">Tell me about your business <svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
     <section id="faq">
       <div class="wrap">
         <div class="sectionHead">
@@ -910,79 +1003,50 @@
 
     <section id="contact">
       <div class="wrap">
-        <div class="sectionHead">
-          <div>
-            <h2>Start a project</h2>
-            <p class="sub">Send the basics. I’ll reply within 24 to 48 hours.</p>
-          </div>
-        </div>
-
+        <p class="eyebrow">Start a project</p>
+        <h2>Tell me what you need.</h2>
+        <p class="sub">Request a free website preview or tell me about a project you’re ready to quote.</p>
         <div class="contactGrid">
-          <div class="panel">
-            <h3>Contact</h3>
-            <ul class="list">
-              <li><b>Email:</b> jessopwebdesign@gmail.com</li>
-              <li><b>Location:</b> Beckley, West Virginia, remote work available</li>
-              <li><b>Response:</b> 24 to 48 hours</li>
-            </ul>
-            <p class="fine">If the form ever fails, email me directly and I’ll respond.</p>
+          <div class="contact-intro">
+            <h3>Prefer email?</h3>
+            <a class="direct-link" href="mailto:jessopwebdesign@gmail.com"><svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg> jessopwebdesign@gmail.com</a>
+            <p>I work from Churchville, Virginia, with businesses locally and remotely. I’ll reply within 24–48 hours.</p>
           </div>
-
-          <div class="panel">
-            <h3>Request form</h3>
-
+          <div class="panel form-panel">
+            <h3>Send a request</h3>
             <form id="leadForm" action="https://formspree.io/f/xojnqpoq" method="POST">
               <div>
-                <label for="name">Name</label>
-                <input id="name" name="name" type="text" autocomplete="name" required />
+                <label for="requestType">I’m interested in</label>
+                <select id="requestType" name="request_type">
+                  <option value="Free website preview">Free website preview</option>
+                  <option value="Project quote">Project quote</option>
+                  <option value="General question">General question</option>
+                </select>
               </div>
-
+              <div class="form-two">
+                <div><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required maxlength="120" aria-describedby="nameError"><p class="field-error" id="nameError"></p></div>
+                <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254" aria-describedby="emailError"><p class="field-error" id="emailError"></p></div>
+              </div>
+              <div class="form-two">
+                <div><label for="business">Business name <span class="fine">(optional)</span></label><input id="business" name="business" type="text" autocomplete="organization" maxlength="150"></div>
+                <div><label for="website">Website or social page <span class="fine">(optional)</span></label><input id="website" name="website" type="text" inputmode="url" maxlength="500" placeholder="Website or profile link"></div>
+              </div>
               <div>
-                <label for="email">Email</label>
-                <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required />
+                <label for="package">Package <span class="fine">(optional)</span></label>
+                <select id="package" name="package"><option value="">Not sure yet</option><option>Starter</option><option>Business</option><option>Redesign</option></select>
               </div>
-
               <div>
-                <label for="business">Business / Industry</label>
-                <input
-                  id="business"
-                  name="business"
-                  type="text"
-                  autocomplete="organization"
-                  placeholder="Roofing, landscaping, barber, brand, etc."
-                />
+                <label for="message">Tell me a little about the project</label>
+                <textarea id="message" name="message" maxlength="3000" required placeholder="What do you do, and what would you like customers to do on the site?" aria-describedby="messageError"></textarea>
+                <p class="field-error" id="messageError"></p>
               </div>
-
-              <div>
-                <label for="package">Package (optional)</label>
-                <input
-                  id="package"
-                  name="package"
-                  type="text"
-                  placeholder="Starter / Business / Redesign"
-                />
-              </div>
-
-              <div>
-                <label for="message">What are you looking for?</label>
-                <textarea
-                  id="message"
-                  name="message"
-                  placeholder="Pages needed, style, deadline, and anything important."
-                  required
-                ></textarea>
-              </div>
-
-              <input type="hidden" name="_subject" value="New Lead - Jessop Web Design" />
-              <input type="hidden" name="_redirect" value="https://jessopwebdesign.com/thanks.html" />
-              <input type="text" name="_gotcha" class="sr" tabindex="-1" autocomplete="off" />
-
+              <input type="hidden" name="_subject" value="New Lead - Jessop Web Design">
+              <input type="hidden" name="_redirect" value="https://jessopwebdesign.com/thanks.html">
+              <div class="sr" aria-hidden="true"><label for="extraField">Leave blank</label><input type="text" id="extraField" name="_gotcha" tabindex="-1" autocomplete="off"></div>
               <button class="btn primary" type="submit">Send Request</button>
-              <p class="fine">By sending this, you agree Jessop Web Design can reply to your request.</p>
-
-              <noscript>
-                <p class="fine">JavaScript is off, but the form will still submit normally.</p>
-              </noscript>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite" aria-atomic="true"></p>
+              <p class="form-error" id="formError" role="alert"></p>
+              <p class="fine">By sending this, you’re asking Jessop Web Design to reply to your inquiry. A preview request does not commit you to a purchase.</p>
             </form>
           </div>
         </div>
@@ -990,18 +1054,12 @@
     </section>
   </main>
 
-  <a class="btn toTop" id="toTop" href="#top" aria-label="Back to top">↑ Top</a>
-
-  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" hidden>
-    <strong id="toastTitle">Sent.</strong>
-    <p id="toastMsg">I’ll get back to you within 24 to 48 hours.</p>
-  </div>
 
   <footer>
     <div class="wrap">
       <div class="foot">
         <span>© <span id="y"></span> Jessop Web Design</span>
-        <span><a href="#top">Back to top</a></span>
+        <span class="footer-links plain-top"><a href="#work">Portfolio</a><a href="#contact">Contact</a><a href="#top">Back to top</a></span>
       </div>
     </div>
   </footer>
@@ -1012,98 +1070,191 @@
 
     const menuBtn = document.getElementById("menuBtn");
     const mobileMenu = document.getElementById("mobileMenu");
-
-    function setMenuState(open) {
-      if (!menuBtn || !mobileMenu) return;
+    const smallNav = matchMedia("(max-width: 1000px)");
+    menuBtn.hidden = false;
+    function setMenu(open, restore = false) {
       menuBtn.setAttribute("aria-expanded", String(open));
       menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
       mobileMenu.hidden = !open;
-      mobileMenu.setAttribute("aria-hidden", String(!open));
+      if (restore) menuBtn.focus();
     }
-
-    menuBtn?.addEventListener("click", () => {
-      const open = menuBtn.getAttribute("aria-expanded") === "true";
-      setMenuState(!open);
+    menuBtn.addEventListener("click", () => setMenu(mobileMenu.hidden));
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape" && !mobileMenu.hidden) setMenu(false, true);
     });
-
-    mobileMenu?.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        if (window.matchMedia("(max-width: 980px)").matches) {
-          setMenuState(false);
-        }
+    document.addEventListener("pointerdown", event => {
+      if (!mobileMenu.hidden && !event.target.closest("header")) setMenu(false, mobileMenu.contains(document.activeElement));
+    });
+    smallNav.addEventListener("change", () => setMenu(false));
+    mobileMenu.querySelectorAll("a[href^='#']").forEach(link => {
+      link.addEventListener("click", event => {
+        const target = document.getElementById(link.hash.slice(1));
+        const heading = target?.querySelector("h1,h2");
+        setMenu(false);
+        if (!target || !heading) return;
+        event.preventDefault();
+        if (location.hash !== link.hash) history.pushState(null,"",link.hash);
+        heading.tabIndex = -1;
+        heading.focus({preventScroll:true});
+        target.scrollIntoView({block:"start"});
       });
     });
 
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") {
-        setMenuState(false);
-      }
-    });
-
-    const toTop = document.getElementById("toTop");
-    const onScroll = () => {
-      if (!toTop) return;
-      if (window.scrollY > 600) toTop.classList.add("show");
-      else toTop.classList.remove("show");
-    };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    onScroll();
-
     const form = document.getElementById("leadForm");
-    const toast = document.getElementById("toast");
-    const toastTitle = document.getElementById("toastTitle");
-    const toastMsg = document.getElementById("toastMsg");
-    let toastTimer;
-
-    function showToast(title, message) {
-      if (!toast || !toastTitle || !toastMsg) return;
-      toastTitle.textContent = title;
-      toastMsg.textContent = message;
-      toast.hidden = false;
-      window.clearTimeout(toastTimer);
-      toastTimer = window.setTimeout(() => {
-        toast.hidden = true;
-      }, 4200);
+    const statusNode = document.getElementById("formStatus");
+    const errorNode = document.getElementById("formError");
+    const submitButton = form.querySelector('button[type="submit"]');
+    const requestType = form.elements.request_type;
+    const packageMenu = form.elements.package;
+    const isPreview = !!document.querySelector('meta[name="jwd-private-preview"]') || !["jessopwebdesign.com","www.jessopwebdesign.com"].includes(location.hostname);
+    const required = ["name","email","message"].map(key => form.elements[key]);
+    form.noValidate = true;
+    document.querySelectorAll("[data-intent]").forEach(link => {
+      link.addEventListener("click", () => {
+        requestType.value = link.dataset.intent;
+        packageMenu.value = link.dataset.package || "";
+      });
+    });
+    const errors = {name:"Enter your name.",email:"Enter a valid email address.",message:"Tell me a little about your project."};
+    function setFieldError(control, text) {
+      const node=document.getElementById(control.id+"Error");
+      node.textContent=text;
+      if (text) control.setAttribute("aria-invalid","true");
+      else control.removeAttribute("aria-invalid");
     }
-
-    form?.addEventListener("submit", async (event) => {
+    function fieldMessage(control) {
+      return !control.value.trim() || !control.validity.valid ? errors[control.id] : "";
+    }
+    required.forEach(control => {
+      control.addEventListener("input", () => {
+        if (control.hasAttribute("aria-invalid")) setFieldError(control, fieldMessage(control));
+      });
+    });
+    let sending = false;
+    form.addEventListener("submit", async event => {
       event.preventDefault();
-
-      const submitButton = form.querySelector('button[type="submit"]');
-      if (submitButton instanceof HTMLButtonElement) {
-        submitButton.disabled = true;
-        submitButton.textContent = "Sending...";
+      if (sending) return;
+      errorNode.textContent="";
+      statusNode.textContent="";
+      let first;
+      required.forEach(control => {
+        const text = fieldMessage(control); setFieldError(control, text);
+        if (text && !first) first=control;
+      });
+      if (first) {
+        errorNode.textContent = "Check the highlighted fields before sending.";
+        first.focus();
+        return;
       }
-
+      if (isPreview) {
+        statusNode.textContent = "Preview only. This test request was not sent.";
+        return;
+      }
+      sending=true;
+      form.setAttribute("aria-busy","true");
+      submitButton.disabled=true;
+      submitButton.textContent="Sending…";
+      const timerController = new AbortController();
+      const timer = setTimeout(() => timerController.abort(), 12000);
       try {
-        const response = await fetch(form.action, {
-          method: "POST",
-          body: new FormData(form),
-          headers: { Accept: "application/json" }
-        });
-
-        if (response.ok) {
-          const redirect = form.querySelector('input[name="_redirect"]')?.value?.trim();
+        const body = new FormData(form);
+        required.forEach(control => body.set(control.name,control.value.trim()));
+        const response = await fetch(form.action, {method:"POST",body,headers:{Accept:"application/json"},signal:timerController.signal});
+        const result = await response.json().catch(() => ({}));
+        if (response.ok && result.ok !== false) {
           form.reset();
-
-          if (redirect) {
-            window.location.assign(redirect);
-            return;
-          }
-
-          showToast("Request sent.", "I’ll get back to you within 24 to 48 hours.");
+          statusNode.textContent="Request sent. I’ll reply within 24–48 hours.";
+        } else if (response.status === 429) {
+          errorNode.textContent="Too many attempts right now. Your details are still here. Wait a little or use the email link.";
+        } else if (response.status === 422 || response.status === 400) {
+          errorNode.textContent="The request wasn’t accepted. Check your details and try again, or use the email link.";
         } else {
-          showToast("Almost.", "Something went wrong. Try again or email me at jessopwebdesign@gmail.com.");
+          errorNode.textContent="The request wasn’t confirmed. Your details are still here. You can retry or use the email link.";
         }
-      } catch {
-        showToast("No connection.", "Please try again or email me at jessopwebdesign@gmail.com.");
+      } catch (e) {
+        errorNode.textContent="I couldn’t confirm the request. Your details are still here. Check your connection or use the email link.";
       } finally {
-        if (submitButton instanceof HTMLButtonElement) {
-          submitButton.disabled = false;
-          submitButton.textContent = "Send Request";
-        }
+        clearTimeout(timer);
+        sending=false;
+        form.removeAttribute("aria-busy");
+        submitButton.disabled=false;
+        submitButton.textContent="Send Request";
       }
     });
+    (() => {
+      if (!window.matchMedia || !window.requestAnimationFrame) return;
+      const motion = matchMedia("(prefers-reduced-motion: no-preference)");
+      const selectors = [
+        [".hero h1, main section:not(.hero) h2, .benefit h3, .step h3, .project h3, .price h3, .price .amt", .43],
+        [".hero .lead, main section:not(.hero) .eyebrow, main section:not(.hero) .sub, .benefit p, .step p, .project p, .price .desc, .price li, .build-note, .about-intro p", .65],
+        [".project figure > img", .09]
+      ];
+      const nodes = selectors.flatMap(([selector,min]) =>
+        Array.from(document.querySelectorAll(selector),el => ({el,min,value:""}))
+      );
+      const header = document.querySelector("body > header");
+      const viewport = window.visualViewport;
+      let frame = null;
+      let listening = false;
+      const resize = "ResizeObserver" in window ? new ResizeObserver(queue) : null;
+      const clamp = value => Math.min(1,Math.max(0,value));
+
+      function paint() {
+        frame = null;
+        if (!listening || !motion.matches) return;
+        const height = viewport?.height || document.documentElement.clientHeight;
+        const viewportTop = viewport?.offsetTop || 0;
+        const top = Math.max(viewportTop,header?.getBoundingClientRect().bottom || 0);
+        const bottom = viewportTop + height;
+        const band = Math.max(56,Math.min(155,(bottom - top) * .23));
+
+        // Read geometry first, then write opacity. Never change layout or scroll position.
+        const next = nodes.map(({el,min}) => {
+          const {top:y,bottom:end} = el.getBoundingClientRect();
+          const depth = Math.min(bottom - y,end - top);
+          const t = clamp(depth / band);
+          const eased = t * t * (3 - 2 * t);
+          return t === 1 ? "" : (min + (1 - min) * eased).toFixed(3);
+        });
+        nodes.forEach((item,i) => {
+          if (item.value === next[i]) return;
+          item.value = next[i];
+          if (item.value) item.el.style.setProperty("--jwd-scroll-opacity",item.value);
+          else item.el.style.removeProperty("--jwd-scroll-opacity");
+        });
+      }
+      function queue() {
+        if (listening && frame === null) frame = requestAnimationFrame(paint);
+      }
+      function setMotion() {
+        if (motion.matches === listening) return;
+        listening = motion.matches;
+        const method = listening ? "addEventListener" : "removeEventListener";
+        window[method]("scroll",queue,{passive:true});
+        window[method]("resize",queue,{passive:true});
+        window[method]("pageshow",queue);
+        document[method]("load",queue,true);
+        viewport?.[method]("resize",queue,{passive:true});
+        viewport?.[method]("scroll",queue,{passive:true});
+        if (listening) {
+          const main = document.querySelector("main");
+          if (main) resize?.observe(main);
+          if (header) resize?.observe(header);
+          queue();
+        } else {
+          resize?.disconnect();
+          if (frame !== null) cancelAnimationFrame(frame);
+          frame = null;
+          for (const item of nodes) {
+            item.value = "";
+            item.el.style.removeProperty("--jwd-scroll-opacity");
+          }
+        }
+      }
+      if (motion.addEventListener) motion.addEventListener("change",setMotion);
+      else if (motion.addListener) motion.addListener(setMotion);
+      setMotion();
+    })();
   </script>
 </body>
 </html>
