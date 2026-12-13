@@ -855,9 +855,62 @@
   }
   </style>
 <style>
-#x22-trigger{color:#82a9ff;background:none;border:0;border-radius:4px;min-width:44px;min-height:44px;padding:0 6px;font:700 .75rem/1 var(--sans,system-ui);letter-spacing:.055em;white-space:nowrap;cursor:pointer;transition:color .2s ease,text-shadow .2s ease}
-#x22-trigger:hover,#x22-trigger:active{color:#c3d4ff;text-shadow:0 0 10px #82a9ff77}
+#x22-trigger{color:#6b91ff;background:none;border:0;border-radius:4px;min-width:44px;min-height:44px;padding:0 6px;font:700 .75rem/1 var(--sans,system-ui);letter-spacing:.055em;white-space:nowrap;cursor:pointer;transition:color .2s ease,text-shadow .2s ease}
+#x22-trigger:hover,#x22-trigger:active{color:#aebfff;text-shadow:0 0 10px #6b91ff66}
 #x22-trigger:focus-visible{outline:2px solid #8ab8ff;outline-offset:2px}
+</style>
+<style id="jwd-expanded-footer-styles">
+  .jwd-footer{
+    --footer-rule:rgba(175,207,223,.15);
+    --footer-muted:#b1c1ce;
+    position:relative;
+    border-top:1px solid var(--footer-rule);
+    background:radial-gradient(ellipse at 14% 0%, rgba(40,125,126,.095),transparent 48%),#0b1119;
+    padding-block:clamp(43px,6vw,72px) max(17px,env(safe-area-inset-bottom,0px));
+  }
+  .jwd-footer .jwd-footer-grid{
+    display:grid;
+    grid-template-columns:minmax(0,1.16fr) minmax(0,.68fr) minmax(0,1fr) minmax(0,1.08fr);
+    align-items:start;
+    gap:clamp(24px,3.25vw,49px);
+    padding-bottom:clamp(30px,4.4vw,49px);
+  }
+  .jwd-footer .jwd-footer-grid>*{min-width:0}
+  .jwd-footer .jwd-footer-grid nav{display:block}
+  .jwd-footer .jwd-footer-grid nav a{padding:0;white-space:normal;background:none}
+  .jwd-footer .jwd-footer-brand{display:inline-flex;align-items:center;gap:11px;min-height:40px;color:#f4f8fb}
+  .jwd-footer .jwd-footer-brand img{width:57px;height:auto;display:block;flex:none}
+  .jwd-footer .jwd-footer-brand span{font:800 clamp(.99rem,1.5vw,1.16rem)/1.18 var(--display);letter-spacing:-.025em}
+  .jwd-footer .jwd-footer-summary,.jwd-footer .jwd-footer-preview-note{margin:10px 0 0;max-width:31ch;color:var(--footer-muted);font-size:.91rem;line-height:1.56}
+  .jwd-footer .jwd-footer-heading{margin:4px 0 13px;color:#91dfd3;font:740 .74rem/1.3 var(--mono);text-transform:uppercase;letter-spacing:.12em}
+  .jwd-footer .jwd-footer-list{display:grid;gap:4px;list-style:none;margin:0;padding:0;color:var(--footer-muted);font-size:.91rem;line-height:1.43}
+  .jwd-footer .jwd-footer-services li{padding-block:4px}
+  .jwd-footer .jwd-footer-list a,.jwd-footer .jwd-footer-email,.jwd-footer .jwd-footer-bar a{display:inline-flex;align-items:center;min-height:32px;color:#d6e1e9}
+  .jwd-footer .jwd-footer-list a:hover,.jwd-footer .jwd-footer-email:hover,.jwd-footer .jwd-footer-bar a:hover{color:#a1eadd;text-decoration:underline;text-underline-offset:.23em}
+  .jwd-footer .jwd-footer-email{font-size:clamp(.81rem,1.2vw,.92rem);display:inline-block;min-height:26px;max-width:100%;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:rgba(147,222,214,.42);text-underline-offset:.24em}
+  .jwd-footer .jwd-footer-cta{font-size:.85rem;min-height:44px;margin-top:13px;max-width:100%;white-space:normal;line-height:1.33;text-align:center}
+  .jwd-footer .jwd-footer-bar{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px 23px;border-top:1px solid var(--footer-rule);padding-top:13px}
+  .jwd-footer .jwd-footer-copyright{margin:0;color:var(--footer-muted);font-size:.81rem;line-height:1.45}
+  .jwd-footer .jwd-footer-tools{display:flex;flex-wrap:wrap;align-items:center;gap:2px 16px;font:650 .81rem/1.35 var(--sans)}
+  .jwd-footer .jwd-footer-tools a{min-height:44px}
+  .jwd-footer .jwd-footer-remembrance{grid-column:1/-1;display:flex;align-items:center;justify-content:center;border-top:1px solid var(--footer-rule);padding-top:5px;text-align:center}
+  .jwd-footer :where(a):focus-visible{outline:2px solid #8de3d5;outline-offset:4px;border-radius:3px}
+  .jwd-footer [hidden]{display:none!important}
+  @media(max-width:850px){
+    .jwd-footer .jwd-footer-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:27px 32px}
+    .jwd-footer .jwd-footer-grid .jwd-footer-brandblock{grid-column:1/-1}
+    .jwd-footer .jwd-footer-grid .jwd-footer-contact{grid-column:1/-1}
+    .jwd-footer .jwd-footer-bar{grid-template-columns:1fr auto}
+    .jwd-footer .jwd-footer-tools{grid-column:1;grid-row:2;gap:0 15px}
+  }
+  @media(max-width:460px){
+    .jwd-footer .jwd-footer-grid{gap:25px 13px;grid-template-columns:minmax(0,.77fr) minmax(0,1.23fr)}
+    .jwd-footer .jwd-footer-list a{min-height:39px}
+    .jwd-footer .jwd-footer-list{font-size:.89rem}
+    .jwd-footer .jwd-footer-bar{grid-template-columns:1fr;gap:1px}
+    .jwd-footer .jwd-footer-tools{grid-column:1;grid-row:auto}
+    .jwd-footer .jwd-footer-remembrance{margin-top:10px}
+  }
 </style>
 </head>
 
@@ -1200,11 +1253,51 @@
   </main>
 
 
-  <footer>
+  <footer class="jwd-footer" id="site-footer" aria-label="Site footer">
     <div class="wrap">
-      <div class="foot">
-        <span>© <span id="y"></span> Jessop Web Design</span>
-        <span class="footer-links plain-top"><a href="#work">Portfolio</a><a href="#contact">Contact</a><a href="#top">Back to top</a><button id="x22-trigger" type="button" aria-label="Forever 22: Open remembrance" aria-haspopup="dialog" hidden>Forever 22</button><button id="site-motion" class="footer-motion" type="button" role="switch" aria-checked="false" aria-label="Background motion" hidden>Motion <span aria-hidden="true">off</span></button></span>
+      <div class="jwd-footer-grid">
+        <div class="jwd-footer-brandblock">
+          <a class="jwd-footer-brand" href="#top"><img src="assets/jwd-mark.webp" width="106" height="54" alt="" loading="lazy" decoding="async"><span>Jessop Web Design</span></a>
+          <p class="jwd-footer-summary">Independent web design and development. Custom websites, online stores, and web apps built around what your customers need to do.</p>
+        </div>
+        <nav aria-labelledby="jwd-footer-navigation">
+          <h2 class="jwd-footer-heading" id="jwd-footer-navigation">Explore</h2>
+          <ul class="jwd-footer-list">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">Portfolio</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="jwd-footer-heading">What we build</h2>
+          <ul class="jwd-footer-list jwd-footer-services">
+            <li>Business websites &amp; portfolios</li>
+            <li>Website redesigns</li>
+            <li>Online stores &amp; catalogs</li>
+            <li>Menus, ordering &amp; reservations</li>
+            <li>Appointment scheduling</li>
+            <li>Custom web applications</li>
+          </ul>
+        </div>
+        <div class="jwd-footer-contact">
+          <h2 class="jwd-footer-heading">Get in touch</h2>
+          <a class="jwd-footer-email" href="mailto:jessopwebdesign@gmail.com">jessopwebdesign@gmail.com</a>
+          <p class="jwd-footer-preview-note">See a personalized homepage concept before you decide. No payment or obligation.</p>
+          <a class="btn primary jwd-footer-cta" href="#contact" data-intent="Free website preview">Get a Free Website Preview</a>
+        </div>
+      </div>
+      <div class="jwd-footer-bar">
+        <p class="jwd-footer-copyright">© <span id="y">2026</span> Jessop Web Design</p>
+        <div class="jwd-footer-tools">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="#top">Back to Top</a>
+          <button id="site-motion" class="footer-motion" type="button" role="switch" aria-checked="false" aria-label="Background motion" hidden>Motion <span aria-hidden="true">off</span></button>
+        </div>
+        <div class="jwd-footer-remembrance">
+          <button id="x22-trigger" type="button" aria-label="Forever 22: Open remembrance" aria-haspopup="dialog" hidden>Forever 22</button>
+        </div>
       </div>
     </div>
   </footer>
