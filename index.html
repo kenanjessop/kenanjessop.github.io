@@ -912,11 +912,57 @@
     .jwd-footer .jwd-footer-remembrance{margin-top:10px}
   }
 </style>
+  <link rel="stylesheet" href="assets/jwd-holiday.css">
+  <script>
+    // Establish the campaign layout before the first paint, not at script activation.
+    if (Date.now() < Date.parse("2027-01-03T23:59:59-05:00") + 1000) document.documentElement.setAttribute("data-jwd-holiday","");
+  </script>
 </head>
 
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <a class="skip skip-motion" href="#site-motion" hidden>Skip to background motion setting</a>
+
+  <aside class="jwd-holiday" id="jwd-holiday" aria-labelledby="jwd-holiday-title">
+    <div class="jwd-holiday__snow" aria-hidden="true">
+      <i class="jwd-holiday__flake" style="--x:3%;--size:1px;--alpha:0.42;--duration:19s;--delay:-3s"></i>
+      <i class="jwd-holiday__flake" style="--x:12%;--size:2px;--alpha:0.52;--duration:14s;--delay:-8s"></i>
+      <i class="jwd-holiday__flake" style="--x:22%;--size:1px;--alpha:0.57;--duration:21s;--delay:-13s"></i>
+      <i class="jwd-holiday__flake" style="--x:31%;--size:3px;--alpha:0.46;--duration:17s;--delay:-9s"></i>
+      <i class="jwd-holiday__flake" style="--x:46%;--size:1px;--alpha:0.47;--duration:16s;--delay:-4s"></i>
+      <i class="jwd-holiday__flake" style="--x:54%;--size:2px;--alpha:0.51;--duration:12s;--delay:-6s"></i>
+      <i class="jwd-holiday__flake" style="--x:63%;--size:1px;--alpha:0.52;--duration:16s;--delay:-4s"></i>
+      <i class="jwd-holiday__flake" style="--x:77%;--size:2px;--alpha:0.55;--duration:19s;--delay:-12s"></i>
+      <i class="jwd-holiday__flake" style="--x:85%;--size:1px;--alpha:0.62;--duration:16s;--delay:-7s"></i>
+      <i class="jwd-holiday__flake" style="--x:97%;--size:3px;--alpha:0.49;--duration:19s;--delay:-14s"></i>
+      <i class="jwd-holiday__flake" style="--x:9%;--size:2px;--alpha:0.4;--duration:22s;--delay:-14s"></i>
+      <i class="jwd-holiday__flake" style="--x:26%;--size:1px;--alpha:0.56;--duration:15s;--delay:-5s"></i>
+      <i class="jwd-holiday__flake" style="--x:38%;--size:2px;--alpha:0.44;--duration:25s;--delay:-3s"></i>
+      <i class="jwd-holiday__flake" style="--x:57%;--size:1px;--alpha:0.7;--duration:17s;--delay:-2s"></i>
+      <i class="jwd-holiday__flake" style="--x:68%;--size:2px;--alpha:0.6;--duration:19s;--delay:-12s"></i>
+      <i class="jwd-holiday__flake" style="--x:73%;--size:1px;--alpha:0.55;--duration:13s;--delay:-5s"></i>
+      <i class="jwd-holiday__flake" style="--x:91%;--size:2px;--alpha:0.5;--duration:15s;--delay:-3s"></i>
+      <i class="jwd-holiday__flake" style="--x:95%;--size:1px;--alpha:0.6;--duration:18s;--delay:-10s"></i>
+      <span class="jwd-holiday__beam"></span>
+    </div>
+    <div class="jwd-holiday__inner">
+      <div class="jwd-holiday__copy">
+        <h2 class="jwd-holiday__title" id="jwd-holiday-title">HAPPY HOLIDAYS FROM JESSOP WEB DESIGN</h2>
+        <p class="jwd-holiday__offer"><strong>$200 OFF</strong> BUSINESS WEBSITE PACKAGES</p>
+        <p class="jwd-holiday__sub">Start the new year with a website built without compromise.</p>
+      </div>
+      <div class="jwd-holiday__timer" role="timer" aria-label="Time remaining until the holiday offer ends" aria-live="off">
+        <span class="jwd-holiday__time"><b>–</b><small>Days</small></span>
+        <span class="jwd-holiday__time"><b>–</b><small>Hours</small></span>
+        <span class="jwd-holiday__time"><b>–</b><small>Mins</small></span>
+        <span class="jwd-holiday__time"><b>–</b><small>Secs</small></span>
+      </div>
+      <div class="jwd-holiday__cta-wrap">
+        <a class="jwd-holiday__cta" href="#contact">Claim Your Holiday Offer</a>
+      </div>
+      <p class="jwd-holiday__terms">Business packages only. A deposit must be received by <time datetime="2027-01-03T23:59:59-05:00">January 3, 2027 at 11:59 PM Eastern</time> to secure the discount.</p>
+    </div>
+  </aside>
 
   <header>
     <div class="wrap">
@@ -1424,5 +1470,6 @@
   <script defer src="assets/jwd-systems-start.js"></script>
   <script defer src="assets/jwd-22-entry.js"></script>
   <script defer src="assets/jwd-scroll-reveal.js"></script>
+  <script defer src="assets/jwd-holiday.js"></script>
 </body>
 </html>

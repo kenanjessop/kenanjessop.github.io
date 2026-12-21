@@ -1,0 +1,119 @@
+/* Limited campaign. Rules are deliberately scoped away from the existing site. */
+.jwd-holiday {display:none}
+html[data-jwd-holiday] .jwd-holiday {
+  --ice:#dbffff; --teal:#76f1d8; --glass:#14313c;
+  display:block;position:relative;isolation:isolate;color:#eef8fc;
+  overflow:hidden;border-block-end:1px solid #355662;
+  background:radial-gradient(ellipse at 62% 118%,#17434b 0%,transparent 58%),
+             radial-gradient(ellipse at 7% -75%,#233d57 0%,transparent 67%),#0a1522;
+  padding-block-start:var(--jwd-safe-top,0px);
+}
+.jwd-holiday[hidden] {display:none!important}
+.jwd-holiday::before {
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;
+  background:linear-gradient(107deg,transparent 10%,#b8f9ff09 10.1%,transparent 45%),
+  repeating-linear-gradient(107deg,transparent 0 61px,#bef7ff10 62px,transparent 63px 92px);
+  mask-image:linear-gradient(90deg,transparent,#0006 30%,#000 88%);
+}
+.jwd-holiday::after {
+  content:"";position:absolute;inset:var(--jwd-safe-top,0px) 0 auto;height:1px;pointer-events:none;
+  background:linear-gradient(90deg,transparent,#3b778b 25%,#c4fcff 59%,#64dec8 73%,transparent);
+}
+.jwd-holiday__inner {
+  position:relative;max-width:var(--max,1160px);margin:auto;display:grid;align-items:center;
+  grid-template-columns:minmax(0,1fr) auto auto;gap:6px clamp(18px,3vw,46px);
+  padding:13px max(var(--pad,18px),env(safe-area-inset-right,0px)) 12px max(var(--pad,18px),env(safe-area-inset-left,0px));
+}
+.jwd-holiday__copy {min-width:0;position:relative}
+.jwd-holiday__title {margin:0;color:#b7cddc;font:800 clamp(.59rem,1vw,.69rem)/1.4 var(--sans,system-ui);letter-spacing:.13em}
+.jwd-holiday__offer {margin:3px 0 2px;color:var(--ice);font:900 clamp(.99rem,2.25vw,1.65rem)/1.12 var(--display,system-ui);letter-spacing:-.035em}
+.jwd-holiday__offer strong {color:var(--teal);font-weight:inherit}
+.jwd-holiday__sub {margin:0;color:#bed4df;font-size:.8rem;line-height:1.35}
+.jwd-holiday__terms {grid-column:1/-1;margin:0;color:#b2cbd6;font-size:.75rem;line-height:1.35;max-width:none}
+.jwd-holiday__timer {display:grid;grid-template-columns:repeat(4,minmax(31px,1fr));gap:4px;min-width:0}
+.jwd-holiday__time {min-width:0;text-align:center;border:1px solid #345660;border-radius:6px;padding:4px 4px 3px;background:linear-gradient(#182d3c,#0c1b27)}
+.jwd-holiday__time b {display:block;color:#e4fbff;font:750 .93rem/1.1 var(--mono,monospace);font-variant-numeric:tabular-nums}
+.jwd-holiday__time small {display:block;margin-top:3px;color:#b6d3dd;font:700 .51rem/1 var(--sans,system-ui);letter-spacing:.055em;text-transform:uppercase}
+.jwd-holiday__cta {
+  min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:7px 14px;border:1px solid #a4fff0;border-radius:7px;background:#81ead7;color:#071e22;
+  font-size:.78rem;font-weight:900;line-height:1.2;text-decoration:none;text-align:center;
+  transition:background-color .2s,color .2s,transform .2s;
+}
+.jwd-holiday__cta:hover {background:#d2fff7;color:#071e22;transform:translateY(-2px)}
+.jwd-holiday__cta:active {transform:translateY(0)}
+.jwd-holiday__snow {position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.jwd-holiday__flake {
+  position:absolute;inset-block-start:0;inset-inline-start:var(--x);width:var(--size);height:var(--size);
+  border-radius:50%;background:#d5ffff;opacity:var(--alpha);
+  animation:jwd-holiday-snow var(--duration) var(--delay) linear infinite;
+}
+@keyframes jwd-holiday-snow {from{transform:translate3d(-13px,-14px,0)}to{transform:translate3d(21px,250px,0)}}
+.jwd-holiday__beam {
+  position:absolute;inset:-25% auto -25% -46%;width:45%;z-index:-1;pointer-events:none;
+  background:linear-gradient(106deg,transparent,#68eee72b 45%,#d1fafe38 53%,transparent 73%);
+  animation:jwd-holiday-beam 9s infinite ease-in-out;
+}
+@keyframes jwd-holiday-beam {0%,20%{transform:translate3d(0,0,0);opacity:0}35%{opacity:.85}64%,100%{transform:translate3d(330%,0,0);opacity:0}}
+@supports (background-clip:text) or (-webkit-background-clip:text) {
+  .jwd-holiday__offer {
+    background-image:linear-gradient(112deg,#dbffff 40%,#fff 50%,#bdf7f7 54%,#dbffff 63%);
+    background-size:240% 100%;background-position:100% 50%;
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    animation:jwd-holiday-type 9s infinite ease-in-out;
+  }
+  @keyframes jwd-holiday-type {0%,21%{background-position:100% 50%}65%,100%{background-position:0 50%}}
+}
+@media(forced-colors:active) {
+  .jwd-holiday__offer {background:none;color:CanvasText}
+  .jwd-holiday__cta {border-color:LinkText}
+}
+@keyframes jwd-holiday-in {from{opacity:.68;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+.jwd-holiday__copy,.jwd-holiday__timer,.jwd-holiday__cta-wrap {animation:jwd-holiday-in .62s both cubic-bezier(.2,.8,.2,1)}
+.jwd-holiday__timer {animation-delay:80ms}
+.jwd-holiday__cta-wrap {animation-delay:150ms}
+.jwd-holiday[data-idle] .jwd-holiday__flake,.jwd-holiday[data-idle] .jwd-holiday__beam,
+.jwd-holiday[data-idle] .jwd-holiday__offer {animation-play-state:paused}
+.jwd-holiday[data-static] *,.jwd-holiday[data-static] *::after {animation:none!important;transition:none!important}
+.jwd-holiday[data-static] .jwd-holiday__beam,.jwd-holiday[data-static] .jwd-holiday__flake {display:none}
+.jwd-holiday[data-static] .jwd-holiday__cta:hover {transform:none}
+#jwd-holiday-form-note {color:#b8eee4;font-size:.78rem;margin:5px 0 1px}
+@media(max-width:790px) {
+  .jwd-holiday__inner {grid-template-columns:minmax(0,1fr) minmax(0,auto);gap:8px 10px;padding-block:10px}
+  .jwd-holiday__copy {grid-column:1/-1}
+  .jwd-holiday__offer {font-size:clamp(.99rem,4.45vw,1.43rem)}
+  .jwd-holiday__timer {justify-self:start}
+  .jwd-holiday__cta-wrap {justify-self:end}
+  /* Two static, tiled particle textures are cheaper than many independent
+     compositor layers on mobile WebKit. No canvas loop and no extra assets. */
+  .jwd-holiday__flake {display:none}
+  .jwd-holiday__snow::before,.jwd-holiday__snow::after {
+    content:"";position:absolute;inset:-140px -26px 0;pointer-events:none;
+    background-size:362px 140px;background-repeat:repeat;
+    animation:jwd-holiday-mobile-snow 17s -6s linear infinite;
+  }
+  .jwd-holiday__snow::before {
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='362' height='140' fill='%23d7f7ff' opacity='.42'%3E%3Ccircle cx='19' cy='13' r='.55'/%3E%3Ccircle cx='48' cy='93' r='.65'/%3E%3Ccircle cx='97' cy='47' r='.7'/%3E%3Ccircle cx='123' cy='119' r='.55'/%3E%3Ccircle cx='183' cy='32' r='.8'/%3E%3Ccircle cx='211' cy='87' r='.6'/%3E%3Ccircle cx='262' cy='19' r='.55'/%3E%3Ccircle cx='290' cy='102' r='.6'/%3E%3Ccircle cx='330' cy='56' r='.7'/%3E%3C/svg%3E");
+  }
+  .jwd-holiday__snow::after {
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='362' height='140' fill='%23d7f7ff' opacity='.57'%3E%3Ccircle cx='35' cy='49' r='1.25'/%3E%3Ccircle cx='86' cy='110' r='.9'/%3E%3Ccircle cx='164' cy='21' r='1.5'/%3E%3Ccircle cx='230' cy='65' r='1.2'/%3E%3Ccircle cx='289' cy='133' r='1.4'/%3E%3Ccircle cx='345' cy='40' r='.9'/%3E%3C/svg%3E");
+    animation-duration:10s;animation-delay:-3s;
+  }
+  .jwd-holiday__offer {animation:none;color:var(--ice);background:none}
+  .jwd-holiday[data-idle] .jwd-holiday__snow::before,.jwd-holiday[data-idle] .jwd-holiday__snow::after {animation-play-state:paused}
+  .jwd-holiday[data-static] .jwd-holiday__snow::before,.jwd-holiday[data-static] .jwd-holiday__snow::after {display:none}
+
+}
+@keyframes jwd-holiday-mobile-snow {
+  from{transform:translate3d(0,0,0)}
+  to{transform:translate3d(0,140px,0)}
+}
+@media(max-width:355px) {
+  .jwd-holiday__cta {padding-inline:8px;gap:4px;font-size:.73rem}
+  .jwd-holiday__timer {grid-template-columns:repeat(4,minmax(28px,1fr))}
+}
+@media(prefers-reduced-motion:reduce) {
+  .jwd-holiday *,.jwd-holiday *::after {animation:none!important;transition:none!important}
+  .jwd-holiday__beam,.jwd-holiday__flake,.jwd-holiday__snow::before,.jwd-holiday__snow::after {display:none;animation:none}
+  .jwd-holiday__cta:hover {transform:none}
+}
