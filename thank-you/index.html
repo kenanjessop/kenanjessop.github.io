@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#0B0F14" />
   <title>Inquiry Status | Jessop Web Design</title>
   <link rel="canonical" href="https://jessopwebdesign.com/thank-you/">
-  <script defer src="/assets/jwd-receipt.js"></script>
+
   <meta name="description" content="Thanks for reaching out to Jessop Web Design." />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -56,13 +56,15 @@
     }
     a:hover{filter:brightness(1.05)}
   </style>
+<link rel="stylesheet" href="/assets/jwd-analytics.css">
+<script defer src="/assets/jwd-analytics.js"></script>
+<script defer src="/assets/jwd-receipt.js"></script>
 </head>
 <body>
   <div class="card">
     <h1 id="receipt-heading">Website inquiries.</h1>
     <p id="receipt-status" role="status">This page can’t verify whether an inquiry was sent. If you need to start a request, use the contact page.</p>
     <a href="/">Back to home</a> <a id="receipt-contact" href="/contact/">Contact Jessop Web Design</a>
-    <div id="receipt-consent" hidden><p>Optional: allow Google analytics or advertising measurement for this confirmed inquiry. Your form answers will not be shared with Google.</p><button id="receipt-allow" type="button">Allow measurement</button> <button id="receipt-decline" type="button">No thanks</button></div>
   </div>
 </body>
 </html>

@@ -1,0 +1,9 @@
+.jwd-analytics-controls{position:fixed;bottom:max(10px,env(safe-area-inset-bottom));left:max(10px,env(safe-area-inset-left));z-index:90;max-width:min(340px,calc(100vw - 20px));font:13px/1.45 system-ui,sans-serif;color:#e7f3f8;text-align:left}
+.jwd-analytics-controls button{border:1px solid #477467;background:#142d32;color:#edf9ff;border-radius:5px;padding:.55rem .75rem;font:inherit;cursor:pointer}
+.jwd-analytics-controls button:focus-visible,.jwd-analytics-controls a:focus-visible{outline:2px solid #73f2da;outline-offset:3px}
+.jwd-analytics-controls .jwd-analytics-panel{padding:12px;background:#101f2b;border:1px solid #4d8179;border-radius:7px;margin-top:5px;box-shadow:0 8px 32px #0006}
+.jwd-analytics-controls .jwd-analytics-panel[hidden]{display:none!important}
+.jwd-analytics-controls .jwd-analytics-panel p{margin:0 0 10px;color:#edf9ff}
+.jwd-analytics-controls .jwd-analytics-panel div{display:flex;flex-wrap:wrap;gap:6px}
+.jwd-analytics-controls .jwd-analytics-panel a{display:inline-block;margin-top:9px;color:#8ae8da;text-decoration:underline}
+.jwd-analytics-controls button[data-choice="granted"]{background:#20665c}
