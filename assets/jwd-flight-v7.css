@@ -1,0 +1,64 @@
+/* Flight: original JWD visually led mission narrative */
+main section.kinetic-launch{min-height:clamp(640px,calc(100svh - 124px),850px);background:#02060e}
+.kinetic-atmosphere{background:radial-gradient(ellipse at 75% 54%,#12446688,transparent 54%),linear-gradient(140deg,#020611,#071529 80%);opacity:1}
+.kinetic-launch::before{background:radial-gradient(ellipse at 70% 76%,#62c7ff22,transparent 44%),repeating-linear-gradient(105deg,transparent 0 8px,#4162970c 8px 9px)}
+.kinetic-launch-inner{max-width:1440px;display:grid;grid-template: auto 1fr auto auto / 48% 52%;align-items:center;padding:30px clamp(24px,5vw,80px) 20px;gap:0}
+.launch-top{grid-column:1/-1}
+.launch-type{text-align:left;grid-row:2;grid-column:1;align-self:center;padding-top:0;z-index:4}
+.launch-type h1{font-size:clamp(4rem,8.1vw,8.8rem);letter-spacing:-.095em;line-height:.88;text-shadow:0 4px 26px #000}
+.launch-type h1 span{display:block}
+.launch-type>p{color:#a5dff2;letter-spacing:.12em;max-width:23ch;margin-top:24px}
+.reactor-stage{grid-row:2/4;grid-column:1/-1;width:100%;height:100%;min-height:480px;position:relative;pointer-events:none;overflow:visible;z-index:1;margin:0}
+.reactor-stage canvas{width:100%;height:100%;position:absolute;inset:0;object-fit:contain}
+.reactor-stage .reactor-fallback{background: url('/assets/jwd-v7-ship.svg') 97% 46%/65% auto no-repeat;opacity:1}
+.reactor-stage.flight-ready .reactor-fallback{opacity:0}
+.reactor-reticle,.reactor-tag{display:none}
+.launch-bottom{grid-column:1;grid-row:3;display:flex;flex-direction:column;align-items:flex-start;gap:15px;z-index:5;padding-bottom:24px}
+.launch-bottom p{max-width:42ch}
+.launch-actions{justify-content:flex-start}
+.launch-baseline{grid-column:1/-1;grid-row:4;z-index:5}
+.flight-canvas{display:block;pointer-events:none}
+.flight-orbit{position:absolute;right:0;top:0;width:75%;height:100%;z-index:-1;opacity:.8}
+.system-pass-art{background:radial-gradient(ellipse at 85% 50%,#0c2e4f,transparent 65%),#020810;opacity:1}
+.system-pass-grid{position:relative;z-index:2}
+.system-layers{filter:drop-shadow(0 0 40px #62daff44);opacity:.7}
+main section.system-pass{min-height:610px;padding-block:clamp(80px,10vw,150px)}
+.flight-station{position:absolute;right:-19%;top:0;width:80%;height:100%;z-index:-1;opacity:.48}
+.service-circuit{background:radial-gradient(ellipse at 90% 40%,#113854,transparent 70%),#020810!important}
+.portfolio-stage .showcase-screen,.portfolio-stage .agency-preview{transform:perspective(1200px) rotateY(calc(var(--travel)*4deg))}
+@media(max-width:800px){
+main section.kinetic-launch{min-height:0}
+.kinetic-launch-inner{display:flex;flex-direction:column;align-items:stretch;padding:10px 17px 15px}
+.launch-top{padding:8px 0}
+.launch-type{padding-top:23px;text-align:left}
+.launch-type h1{font-size:clamp(3.4rem,12vw,6rem);line-height:.89}
+.launch-type h1 span{display:block}
+.launch-type p{margin-top:12px;font-size:.78rem;max-width:none}
+.reactor-stage{height:clamp(225px,46vw,375px);min-height:0;margin:-3px 0 0}
+.reactor-stage .reactor-fallback{background-position:center;background-size:contain}
+.launch-bottom{padding:0 0 13px;gap:10px}
+.launch-bottom p{font-size:.92rem;line-height:1.4}
+.launch-actions{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.launch-actions .btn{min-height:46px;font-size:.78rem;text-align:center;padding-inline:8px}
+.launch-baseline{padding-top:6px}
+.launch-baseline>span{display:none}
+.launch-baseline a{margin:auto}
+.flight-orbit{width:100%;height:65%;top:auto;bottom:0;opacity:.88}
+.system-layers{opacity:.55}
+main section.system-pass{min-height:0;padding-block:55px}
+.flight-station{width:130%;right:-45%;height:65%;top:18%;opacity:.38}
+}
+@media(prefers-reduced-motion:reduce){.flight-canvas{transform:none!important}}
+
+.kinetic-atmosphere{background:linear-gradient(90deg,#020610c9 0%,#04091777 43%,transparent 67%),url('/assets/jwd-v7-stars.svg') center/cover,radial-gradient(ellipse at 75% 72%,#297bc65c,transparent 48%),radial-gradient(ellipse at 90% 25%,#2b3e6c60,transparent 43%),#020510}
+.kinetic-launch::after{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 79% 50%,#4b92d131,transparent 38%);pointer-events:none}
+.launch-type h1 span:nth-child(3){color:#79e6fc;background:linear-gradient(112deg,#c0fff9,#66e0fa 46%,#358aff);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none}
+.flight-canvas[data-flight="ship"]{filter:drop-shadow(0 0 24px #25b7ff64) drop-shadow(0 8px 16px #000)}
+.system-pass-art{background:url('/assets/jwd-v7-stars.svg') center/cover,radial-gradient(ellipse at 85% 50%,#17477b,transparent 65%),#020810}
+@media(max-width:800px){.launch-type h1 span:nth-child(3){text-shadow:none}.reactor-stage{height:clamp(220px,58vw,365px)}}
+
+@media(max-width:800px){.reactor-stage{height:clamp(178px,49vw,330px)}.launch-type{align-self:stretch}.launch-type h1{max-width:none;margin:0}.launch-type p{margin-top:9px}.launch-bottom{gap:8px}.launch-bottom p{font-size:.93rem}.launch-baseline{padding-top:3px}}
+.flight-station{width:65%;height:74%;right:-5%;top:5%}
+@media(max-width:800px){.flight-station{width:100%;height:48%;right:-35%;top:9%}}
+.kinetic-atmosphere{background:linear-gradient(90deg,#020610e5 0%,#04091766 42%,transparent 72%),url('/assets/jwd-v7-stars.svg') center/cover,url('/assets/jwd-v7-space-plate.webp') center/cover no-repeat,#020510}
+@media(max-width:800px){.kinetic-atmosphere{background:linear-gradient(180deg,#020610ee 0%,#02061099 43%,#02061024 65%,#020610be 100%),url('/assets/jwd-v7-stars.svg') center/cover,url('/assets/jwd-v7-space-plate.webp') 71% center/cover no-repeat,#020510}}

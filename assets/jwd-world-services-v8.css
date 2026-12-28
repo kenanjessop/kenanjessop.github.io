@@ -1,0 +1,21 @@
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.35s}
+body.world-service-page{background:#070d1c;color:#dfedf8}
+.world-service-page .header{background:#081320f5}
+.world-service-page .kinetic-service-hero{background:#071121!important;min-height:clamp(480px,73vh,730px);display:flex;align-items:center;padding-block:80px}
+.world-service-page .kinetic-service-hero .service-wave{opacity:1;background-image:linear-gradient(90deg,#060e1ef5 0%,#071222ad 36%,#07122260 65%,#07122215),var(--world-service-art,url('/assets/jwd-v8-town.webp'));background-position:63% center;transform:translateY(calc(var(--travel,0)*-22px)) scale(1.045)}
+.world-service-page .kinetic-service-hero h1{font-size:clamp(3.6rem,6.8vw,7rem);letter-spacing:-.078em;line-height:.95;max-width:14ch;color:#f2faff}
+.world-service-page .lead{color:#d4e7f5;max-width:47ch;font-size:clamp(1rem,1.5vw,1.24rem)}
+.world-service-page .content{padding-block:clamp(52px,7vw,95px)}
+.world-service-page .content h2{font-size:clamp(2.15rem,4vw,4.2rem);line-height:1;letter-spacing:-.05em}
+.world-service-page .steps{background:transparent;border:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5%;margin-top:35px}
+.world-service-page .step{border:0;border-top:1px solid #5b9fae;border-radius:0;background:transparent;padding:28px 0}
+.world-service-page .step span{color:#88e8df;font-size:.9rem}
+.world-service-page .step h3{font-size:clamp(1.35rem,2.2vw,2rem)}
+.world-service-page .service-list{background:transparent;border:0}
+.world-service-page .service-list li{padding:24px 0;border-color:#41627b}
+.world-service-page[data-service-art="launch"]{--world-service-art:url('/assets/jwd-v8-launch.webp')}
+.world-service-page[data-service-art="orbit"]{--world-service-art:url('/assets/jwd-v8-orbit.webp')}
+.world-service-page[data-service-art="town"]{--world-service-art:url('/assets/jwd-v8-town.webp')}
+@media(max-width:700px){.world-service-page .kinetic-service-hero{min-height:0;padding-block:60px}.world-service-page .kinetic-service-hero h1{font-size:clamp(2.75rem,9.3vw,4.6rem)}.world-service-page .kinetic-service-hero .service-wave{background-position:66% center;background-image:linear-gradient(90deg,#061020e8,#07122280),var(--world-service-art,url('/assets/jwd-v8-town.webp'))}.world-service-page .steps{grid-template-columns:1fr;gap:10px}.world-service-page .step{padding:18px 0}}
+@media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none!important}.world-service-page .kinetic-service-hero .service-wave{transform:none}}

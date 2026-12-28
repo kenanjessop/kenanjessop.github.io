@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-<head>
+<head><script>(()=>{const reduce=matchMedia("(prefers-reduced-motion: reduce)");let off=false;try{off=localStorage.getItem("jwd-background-motion")==="off"}catch{}if(off||reduce.matches||navigator.connection?.saveData||document.hidden)return;const start=()=>{const v=document.querySelector(".v10-film[data-src]");if(!v)return false;observer.disconnect();const narrow=matchMedia("(max-width:800px)").matches,source=narrow&&v.dataset.mobileSrc?v.dataset.mobileSrc:v.dataset.src,poster=narrow&&v.dataset.mobilePoster?v.dataset.mobilePoster:v.dataset.poster;if(poster)v.poster=poster;v.muted=true;v.defaultMuted=true;v.playsInline=true;v.preload="auto";function v31Reveal(v,arm=false){if((v.paused&&!arm)||v.dataset.v10Playing==="true")return;if(typeof v.requestVideoFrameCallback!=="function"){if(!v.paused)v.dataset.v10Playing="true";return}const source=v.getAttribute("src");if(v._v31Pending&&v._v31Source===source)return;v._v31Pending=true;v._v31Source=source;const generation=v._v31Generation=(v._v31Generation||0)+1;v.requestVideoFrameCallback(()=>{if(v._v31Generation!==generation)return;v._v31Pending=false;if(v.paused||v.getAttribute("src")!==source||v.readyState<2)return;v.dataset.v31Presented="true";v.dataset.v10Playing="true"})}v.addEventListener("playing",()=>v31Reveal(v));v.src=source;v31Reveal(v,true);v.play().catch(()=>{});return true};const observer=new MutationObserver(start);observer.observe(document.documentElement,{childList:true,subtree:true});start()})();</script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#0a1521" />
@@ -36,23 +36,10 @@
   <meta name="twitter:image" content="https://jessopwebdesign.com/og-image-v2.png" />
   <meta name="twitter:image:alt" content="Jessop Web Design" />
 
-  <link rel="icon" type="image/png" href="favicon.png" />
-  <link rel="shortcut icon" href="favicon.png" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="shortcut icon" href="/favicon.png" />
 
-  <script>
-    (() => {
-      if (!window.fetch || document.hidden || (location.hash && location.hash !== "#top")) return;
-      if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-      try { if (localStorage.getItem("jwd-background-motion") === "off") return; } catch {}
-      const mobile = matchMedia("(max-width: 800px), (pointer: coarse)").matches || navigator.connection?.saveData;
-      const format = 'video/mp4; codecs="avc1.' + (mobile ? '64001f' : '640020') + '"';
-      const streaming = [window.ManagedMediaSource, window.MediaSource].some(API => API?.isTypeSupported?.(format));
-      const file = "assets/jwd-systems-" + (mobile ? "mobile" : "desktop") + (streaming ? "-stream" : "") + ".mp4";
-      const request = streaming ? {credentials:"same-origin"} : {headers:{Range:"bytes=0-1"},credentials:"same-origin"};
-      window.__jwdWarm = {mobile, streaming, response:fetch(file, request).catch(() => null)};
-    })();
-  </script>
-  <link rel="preload" href="assets/jwd-manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/jwd-manrope.woff2" as="font" type="font/woff2" crossorigin>
 
   <style>
     :root{
@@ -819,7 +806,7 @@
     @media(max-width:740px){#work .project--landscape .project-preview{min-height:0}}
     @media(prefers-reduced-motion:reduce){#work .project-link{transition:none}}
   </style>
-  <link rel="stylesheet" href="assets/jwd-orbit-fast.css">
+  <link rel="stylesheet" href="/assets/jwd-orbit-fast.css">
 
   <script type="application/ld+json">
   {
@@ -850,7 +837,10 @@
     }
   }
   </script>
-  <link rel="stylesheet" href="assets/jwd-expansion.css">
+  <link rel="stylesheet" href="/assets/jwd-expansion.css">
+  <link rel="stylesheet" href="/assets/jwd-cinematic-agency.css">
+  <link rel="stylesheet" href="/assets/jwd-kinetic-v6.css">
+  <link rel="stylesheet" href="/assets/jwd-v10.css">
   <style>
   @media(prefers-reduced-motion:no-preference){
     [data-scroll-reveal]{opacity:var(--jwd-appear,1);translate:0 var(--jwd-rise,0px)}
@@ -915,20 +905,14 @@
     .jwd-footer .jwd-footer-remembrance{margin-top:10px}
   }
 </style>
-  <link rel="stylesheet" href="assets/jwd-holiday.css">
+  <link rel="stylesheet" href="/assets/jwd-holiday.css">
   <script>
     // Establish the campaign layout before the first paint, not at script activation.
     if (Date.now() < Date.parse("2027-01-03T23:59:59-05:00") + 1000) document.documentElement.setAttribute("data-jwd-holiday","");
   </script>
 <link rel="stylesheet" href="/assets/jwd-analytics.css">
 <script defer src="/assets/jwd-analytics.js"></script>
-</head>
-
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <a class="skip skip-motion" href="#site-motion" hidden>Skip to background motion setting</a>
-
-  <aside class="jwd-holiday" id="jwd-holiday" aria-labelledby="jwd-holiday-title">
+<link rel="preload" as="image" href="/assets/jwd-v10-home-mobile.webp" media="(max-width:800px)" fetchpriority="high"><link rel="preload" as="image" href="/assets/jwd-v10-home.webp" media="(min-width:801px)" fetchpriority="high"></head><body class="v10-page v10-home"><a class="skip" href="#main">Skip to content</a><a class="skip skip-motion" href="#site-motion" hidden>Skip to background motion setting</a><aside class="jwd-holiday" id="jwd-holiday" aria-labelledby="jwd-holiday-title">
     <div class="jwd-holiday__snow" aria-hidden="true">
       <i class="jwd-holiday__flake" style="--x:3%;--size:1px;--alpha:0.42;--duration:19s;--delay:-3s"></i>
       <i class="jwd-holiday__flake" style="--x:12%;--size:2px;--alpha:0.52;--duration:14s;--delay:-8s"></i>
@@ -963,365 +947,26 @@
         <span class="jwd-holiday__time"><b>–</b><small>Secs</small></span>
       </div>
       <div class="jwd-holiday__cta-wrap">
-        <a class="jwd-holiday__cta" href="#contact">Claim Your Holiday Offer</a>
+        <a class="jwd-holiday__cta" href="/contact/?intent=holiday">Claim Your Holiday Offer</a>
       </div>
       <p class="jwd-holiday__terms">Business packages only. A deposit must be received by <time datetime="2027-01-03T23:59:59-05:00">January 3, 2027 at 11:59 PM Eastern</time> to secure the discount.</p>
     </div>
-  </aside>
-
-  <header>
-    <div class="wrap">
-      <div class="nav">
-        <a class="brand" href="#top" aria-label="Jessop Web Design home">
-          <img class="mark" src="assets/jwd-mark.webp" width="106" height="54" alt="" fetchpriority="high">
-          <span><span class="brand-name">Jessop Web Design</span><small>Web design &amp; development</small></span>
-        </a>
-        <nav class="primary-nav" aria-label="Primary">
-          <a href="#services">Services</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#contact">Contact</a>
-        </nav>
-        <div class="actions">
-          <a class="btn primary nav-cta" href="#contact" data-intent="Free website preview">Free Preview</a>
-          <button id="menuBtn" class="hamburger" type="button" aria-controls="mobileMenu" aria-expanded="false" aria-label="Open menu" hidden><svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
-        </div>
-      </div>
-      <nav id="mobileMenu" class="mobileMenu" aria-label="Mobile" hidden>
-        <a href="#services">Services</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#contact">Contact</a>
-        <a class="btn primary" href="#contact" data-intent="Free website preview">Get a Free Website Preview</a>
-      </nav>
-      <noscript><style>@media(max-width:1000px){.no-script-nav{display:flex!important;gap:8px;flex-wrap:wrap;margin-bottom:8px}}</style>
-        <nav class="no-script-nav" aria-label="Section links" hidden><a href="#services">Services</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-      </noscript>
-    </div>
-  </header>
-  <main id="main" tabindex="-1">
-    <section class="hero" id="top" aria-labelledby="mainTitle">
-      <div class="wrap heroGrid">
-        <div class="kinetic-title">
-          <div class="kicker"><span class="dot" aria-hidden="true"></span> Custom-coded · no templates</div>
-          <h1 id="mainTitle">Websites that feel established the moment they load.</h1>
-        </div>
-        <figure class="orbit-art" aria-hidden="true">
-          <div class="orbit-stage" id="orbit-stage">
-            <img class="orbit-poster" src="assets/jwd-systems-poster.webp" width="1080" height="792" alt="" decoding="async" fetchpriority="high">
-            <div class="orbit-fallback"><div class="orbit-fallback-mesh"></div><i></i><b></b></div>
-            <video class="orbit-film" width="1080" height="792" muted playsinline loop preload="none" disablepictureinpicture disableremoteplayback tabindex="-1"></video>
-          </div>
-        </figure>
-        <div class="kinetic-body">
-          <p class="lead">Custom websites, online stores, and web applications built around what your customers need to do: shop, book, explore your work, or get in touch.</p>
-          <div class="heroActions">
-            <a class="btn primary" href="#contact" data-intent="Free website preview">Get a Free Website Preview</a>
-            <a class="btn" href="#work">Explore the Work</a>
-          </div>
-          <p class="preview-note">A personalized homepage concept for your business. No payment or obligation.</p>
-          <div class="metaRow" role="group" aria-label="Website highlights">
-            <span class="chip"><svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M10 18h4"/></svg><b>Built for phones</b></span>
-            <span class="chip"><svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><b>Search-friendly</b></span>
-            <span class="chip"><svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m8 6-5 6 5 6m8-12 5 6-5 6m-3-14-2 16"/></svg><b>Hand-coded</b></span>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section id="services">
-      <div class="wrap">
-        <p class="eyebrow">Services</p>
-        <h2>Built around how you do business.</h2>
-        <p class="sub">The right website depends on what people come to do. A shopper, a dinner guest, and someone comparing contractors shouldn’t have to follow the same path.</p>
-        <div class="capabilities" role="group" aria-label="What I build">
-          <article><span>01 / CUSTOM WEBSITES</span><h3>Business sites &amp; portfolios</h3><p>Tell your story, show your work, and make it easy to reach you. For companies, professionals, personal brands, and service businesses.</p></article>
-          <article><span>02 / E-COMMERCE</span><h3>Stores &amp; product catalogs</h3><p>Help customers browse, compare, and buy. For retail shops, clothing labels, and product brands. A catalog can also work without checkout.</p></article>
-          <article><span>03 / HOSPITALITY</span><h3>Menus, ordering &amp; reservations</h3><p>For restaurants, cafés, bars, and hospitality venues. Show clear menus and hours, and give guests a direct path to the right ordering or reservation service.</p></article>
-          <article><span>04 / APPOINTMENTS</span><h3>Scheduling &amp; booking</h3><p>Let customers see what’s offered and find the right way to book. Connect a compatible scheduler or start with a simple request form.</p></article>
-          <article><span>05 / CUSTOM DEVELOPMENT</span><h3>Web apps &amp; specialized features</h3><p>Need a searchable inventory, an interactive calculator, or a more involved workflow? We’ll confirm the requirements and test what’s feasible before I quote the build.</p></article>
-        </div>
-        <p class="build-note"><strong>Already use a platform?</strong> I’ll check what it supports before recommending an integration, and spell out any fees before you commit.</p>
-      </div>
-    </section>
-    <section id="work">
-      <div class="wrap">
-        <div class="work-heading"><div><p class="eyebrow">Portfolio / Concept projects</p>
-        <h2>See what a site could do for your business.</h2></div>
-        <p class="sub">Try six interactive concept sites spanning fashion, hospitality, automotive, and home services. These are not commissioned client projects.</p></div>
-        <div class="workGrid">
-          <article class="project project--apparel">
-            <figure class="project-preview concept-cover">
-              <img src="assets/exp-apparel-hero.webp" loading="lazy" decoding="async" alt="Close portrait of a model wrapped in a beige trench coat">
-            </figure>
-            <div class="project-body"><span class="project-concept">Concept project</span><span class="project-meta">Fashion / Storefront</span><h3>Form &amp; Weft</h3><p>Browse the collection, select a size, and take a shopping bag through a checkout preview.</p>
-              <a class="project-link" href="work/form-and-weft.html" target="_blank" rel="noopener noreferrer" aria-label="Explore Form &amp; Weft demo (opens in a new tab)">Explore the demo <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-          <article class="project project--dining">
-            <figure class="project-preview concept-cover">
-              <img src="assets/exp-dining-hero.webp" loading="lazy" decoding="async" alt="A table set for dinner in a candlelit room">
-            </figure>
-            <div class="project-body"><span class="project-concept">Concept project</span><span class="project-meta">Hospitality / Restaurant</span><h3>Ember &amp; Salt</h3><p>Explore a seasonal menu, try a table reservation, or build a pickup order.</p>
-              <a class="project-link" href="work/ember-and-salt.html" target="_blank" rel="noopener noreferrer" aria-label="Explore Ember &amp; Salt demo (opens in a new tab)">Explore the demo <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-          <article class="project project--moto">
-            <figure class="project-preview concept-cover">
-              <img src="assets/exp-moto-hero.webp" loading="lazy" decoding="async" alt="A rider cornering a sport motorcycle on a track">
-            </figure>
-            <div class="project-body"><span class="project-concept">Concept project</span><span class="project-meta">Automotive / Dealership</span><h3>Apex Motorworks</h3><p>Search and filter sample inventory, then open the listing for specs and vehicle details.</p>
-              <a class="project-link" href="work/apex-motorworks.html" target="_blank" rel="noopener noreferrer" aria-label="Explore Apex Motorworks demo (opens in a new tab)">Explore the demo <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-          <article class="project project--landscape">
-            <figure class="project-preview">
-              <img class="project-screen project-screen--desktop" src="assets/preview-ridge-and-root-desktop-640.webp" srcset="assets/preview-ridge-and-root-desktop-640.webp 640w, assets/preview-ridge-and-root-desktop-1280.webp 1280w, assets/preview-ridge-and-root-desktop-1920.webp 1920w" sizes="(max-width: 760px) 76vw, 55vw" width="1920" height="1200" alt="Ridge and Root live demo homepage on desktop" loading="lazy" decoding="async">
-              <img class="project-screen project-screen--mobile" src="assets/preview-ridge-and-root-mobile-320.webp" srcset="assets/preview-ridge-and-root-mobile-320.webp 320w, assets/preview-ridge-and-root-mobile-640.webp 640w, assets/preview-ridge-and-root-mobile-780.webp 780w" sizes="(max-width: 760px) 20vw, 13vw" width="780" height="1560" alt="Ridge and Root live demo homepage on mobile" loading="lazy" decoding="async">
-              <figcaption>Desktop <span aria-hidden="true">/</span> Mobile</figcaption>
-            </figure>
-            <div class="project-body">
-              <span class="project-meta">01 / Landscaping &amp; hardscaping</span>
-              <h3>Ridge &amp; Root</h3>
-              <span class="project-concept">Concept project</span>
-              <p>An editorial landscaping site with full-bleed garden photography and a gallery you can browse by keyboard. The project planner turns selected services into a sample brief.</p>
-              <a class="project-link" href="work/ridge-and-root.html" target="_blank" rel="noopener noreferrer" aria-label="View Live Website: Ridge and Root (opens in a new tab)">View Live Website</a>
-            </div>
-          </article>
-          <article class="project project--detail">
-            <figure class="project-preview">
-              <img class="project-screen project-screen--desktop" src="assets/preview-night-shift-desktop-640.webp" srcset="assets/preview-night-shift-desktop-640.webp 640w, assets/preview-night-shift-desktop-1280.webp 1280w, assets/preview-night-shift-desktop-1920.webp 1920w" sizes="(max-width: 760px) 76vw, 40vw" width="1920" height="1200" alt="Night Shift live demo homepage on desktop" loading="lazy" decoding="async">
-              <img class="project-screen project-screen--mobile" src="assets/preview-night-shift-mobile-320.webp" srcset="assets/preview-night-shift-mobile-320.webp 320w, assets/preview-night-shift-mobile-640.webp 640w, assets/preview-night-shift-mobile-780.webp 780w" sizes="(max-width: 760px) 20vw, 10vw" width="780" height="1560" alt="Night Shift live demo homepage on mobile" loading="lazy" decoding="async">
-              <figcaption>Desktop <span aria-hidden="true">/</span> Mobile</figcaption>
-            </figure>
-            <div class="project-body">
-              <span class="project-meta">02 / Premium automotive detailing</span>
-              <h3>Night Shift</h3>
-              <span class="project-concept">Concept project</span>
-              <p>A cinematic detailing site with high-contrast photography and a package finder. Pick a treatment and it carries straight into the sample quote.</p>
-              <a class="project-link" href="work/night-shift.html" target="_blank" rel="noopener noreferrer" aria-label="View Live Website: Night Shift (opens in a new tab)">View Live Website</a>
-            </div>
-          </article>
-          <article class="project project--build">
-            <figure class="project-preview">
-              <img class="project-screen project-screen--desktop" src="assets/preview-plumbline-desktop-640.webp" srcset="assets/preview-plumbline-desktop-640.webp 640w, assets/preview-plumbline-desktop-1280.webp 1280w, assets/preview-plumbline-desktop-1920.webp 1920w" sizes="(max-width: 760px) 76vw, 40vw" width="1920" height="1200" alt="Plumbline live demo homepage on desktop" loading="lazy" decoding="async">
-              <img class="project-screen project-screen--mobile" src="assets/preview-plumbline-mobile-320.webp" srcset="assets/preview-plumbline-mobile-320.webp 320w, assets/preview-plumbline-mobile-640.webp 640w, assets/preview-plumbline-mobile-780.webp 780w" sizes="(max-width: 760px) 20vw, 10vw" width="780" height="1560" alt="Plumbline live demo homepage on mobile" loading="lazy" decoding="async">
-              <figcaption>Desktop <span aria-hidden="true">/</span> Mobile</figcaption>
-            </figure>
-            <div class="project-body">
-              <span class="project-meta">03 / Construction &amp; excavation</span>
-              <h3>Plumbline</h3>
-              <span class="project-concept">Concept project</span>
-              <p>An industrial site built around job-site photos and a four-mode estimate builder. The questions adapt to grading, drainage, clearing, or excavation.</p>
-              <a class="project-link" href="work/plumbline.html" target="_blank" rel="noopener noreferrer" aria-label="View Live Website: Plumbline (opens in a new tab)">View Live Website</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-    <section id="process">
-      <div class="wrap">
-        <p class="eyebrow">How it works</p>
-        <h2>Know what happens before you commit.</h2>
-        <div class="steps">
-          <article class="step"><span class="step-num">01 / PREVIEW</span><h3>See a direction</h3><p>Tell me about your business. I’ll show you a personalized homepage concept at no cost.</p></article>
-          <article class="step"><span class="step-num">02 / BUILD</span><h3>Agree on scope</h3><p>If you want to move forward, we’ll settle the pages, price, and timeline before I write the site.</p></article>
-          <article class="step"><span class="step-num">03 / LAUNCH</span><h3>Review and go live</h3><p>You’ll have a chance to review the build. After launch, you can reach me directly for updates.</p></article>
-        </div>
-      </div>
-    </section>
-    <section id="pricing">
-      <div class="wrap">
-        <div class="sectionHead">
-          <div>
-            <h2>Pricing</h2>
-            <p class="sub">Straightforward ranges. No surprises.</p>
-          </div>
-        </div>
-
-        <div class="priceGrid">
-          <div class="price">
-            <small>Starter</small>
-            <h3>One-Page Site</h3>
-            <div class="amt">$300-$500</div>
-            <p class="desc">A focused launch page for a new business, brand, or offer.</p>
-            <ul>
-              <li>Custom design + build</li>
-              <li>Mobile-first layout</li>
-              <li>Contact form setup</li>
-              <li>Basic SEO setup</li>
-            </ul>
-            <a class="btn" href="#contact" data-intent="Project quote" data-package="Starter">Choose Starter</a>
-          </div>
-
-          <div class="price featured">
-            <small>Most Popular</small>
-            <h3>Business Site</h3>
-            <div class="amt">$900-$1,400</div>
-            <p class="desc">A multi-page site for a business, practice, personal brand, or organization.</p>
-            <ul>
-              <li>Home, core content, and contact pages</li>
-              <li>FAQ and trust-building structure</li>
-              <li>Performance optimization</li>
-              <li>Easy future expansion</li>
-            </ul>
-            <a class="btn primary" href="#contact" data-intent="Project quote" data-package="Business">Choose Business</a>
-          </div>
-
-          <div class="price">
-            <small>Redesign</small>
-            <h3>Cleanup / Redesign</h3>
-            <div class="amt">$300-$700</div>
-            <p class="desc">For existing sites that need a modern refresh, cleanup, or performance boost.</p>
-            <ul>
-              <li>Layout and styling refresh</li>
-              <li>Fix spacing, typography, and consistency</li>
-              <li>Speed and mobile improvements</li>
-              <li>Content cleanup if needed</li>
-            </ul>
-            <a class="btn" href="#contact" data-intent="Project quote" data-package="Redesign">Choose Redesign</a>
-          </div>
-        </div>
-
-        <div class="special-pricing" role="group" aria-label="Storefront and custom development pricing">
-          <article class="special-offer">
-            <p class="eyebrow">E-commerce</p><h3>Online Store</h3><p class="special-price">$1,500–$2,500</p>
-            <p>Typical range for a small catalog, product and collection pages, and a configured hosted checkout on a compatible platform. Up to 10 initial products; you supply product details and photos.</p>
-            <a class="btn" href="#contact" data-intent="Project quote" data-package="Online Store" data-site-type="Online store">Discuss an online store</a>
-          </article>
-          <article class="special-offer">
-            <p class="eyebrow">Advanced development</p><h3>Custom Development</h3><p class="special-price">From $2,500 · scoped quote</p>
-            <p>For specialized workflows, searchable inventories, and custom web applications. I’ll confirm platform limits, data needs, testing, and ongoing support before committing to a build.</p>
-            <a class="btn" href="#contact" data-intent="Project quote" data-package="Custom Development" data-site-type="Custom web application">Discuss a custom build</a>
-          </article>
-        </div>
-        <p class="fine price-scope">Exact quotes depend on pages, content, product count, and integrations. A link or compatible embed for an existing booking or ordering platform can often be scoped into a Business Site. Hosting, platform subscriptions, payment fees, and ongoing maintenance are separate and agreed in advance.</p>
-      </div>
-    </section>
-
-    <section id="about">
-      <div class="wrap about-grid">
-        <div><p class="eyebrow">About Jessop Web Design</p><h2>Meet Kenan Jessop.</h2></div>
-        <div class="about-intro">
-          <p>I’m the independent owner and developer behind Jessop Web Design, based in Churchville, Virginia. I work with businesses in Staunton, Waynesboro and throughout Augusta County, as well as remotely nationwide. When you reach out, you’re talking to the person who will build your site.</p>
-          <p>I write the code myself and build around what your customers need. That could be a product they’re looking for, a menu they can read on their phone, or a straightforward way to book or reach you.</p>
-          <p>Local businesses can request a free, no-obligation consultation at their business location by appointment, or meet remotely. <a class="direct-link" href="/augusta-county-web-design.html">Explore web design for Staunton and Augusta County.</a></p>
-          <a class="direct-link" href="#contact" data-intent="Project quote">Tell me about your business <svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
-        </div>
-      </div>
-    </section>
-    <section id="faq">
-      <div class="wrap">
-        <div class="sectionHead">
-          <div>
-            <h2>FAQ</h2>
-            <p class="sub">Quick answers that make it easy to move forward.</p>
-          </div>
-        </div>
-
-        <div class="faq">
-          <details><summary>Can you add checkout, ordering, or reservations? <span class="chev" aria-hidden="true">⌄</span></summary><p>Where there’s a suitable platform, I can scope a link, embed, or supported integration. Before you commit, we’ll review what the platform supports, what you’ll need to provide, and any ongoing costs. The portfolio demos don’t take payments, orders, or bookings.</p></details>
-          <details>
-            <summary>Do you use templates? <span class="chev" aria-hidden="true">⌄</span></summary>
-            <p>No. I design and code the site around your business. When a project needs payments, scheduling, or ordering, I’ll recommend a compatible platform rather than rebuilding systems that already work.</p>
-          </details>
-
-          <details>
-            <summary>Can you work with my domain and hosting? <span class="chev" aria-hidden="true">⌄</span></summary>
-            <p>Yes. If you already have a domain, I can connect everything and get it live cleanly.</p>
-          </details>
-
-          <details>
-            <summary>How fast can we launch? <span class="chev" aria-hidden="true">⌄</span></summary>
-            <p>Once content is ready, builds move quickly. I’ll give you a clear timeline up front.</p>
-          </details>
-
-          <details>
-            <summary>What about edits later? <span class="chev" aria-hidden="true">⌄</span></summary>
-            <p>You can reach me directly for updates and improvements as your business grows.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact">
-      <div class="wrap">
-        <p class="eyebrow">Start a project</p>
-        <h2>Tell me what you need.</h2>
-        <p class="sub">Request a free homepage preview or tell me what you’d like customers to do on your site. It’s fine if you’re still deciding what to build.</p>
-        <div class="contactGrid">
-          <div class="contact-intro">
-            <h3>Prefer email?</h3>
-            <p><a class="direct-link" href="/contact/">Open the dedicated contact page</a></p>
-            <a class="direct-link" href="mailto:jessopwebdesign@gmail.com"><svg class="line-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg> jessopwebdesign@gmail.com</a>
-            <p>I work from Churchville, Virginia, with businesses locally and remotely. Free consultations are available by appointment at your local business or remotely. I’ll reply within 24–48 hours.</p>
-          </div>
-          <div class="panel form-panel">
-            <h3>Send a request</h3>
-            <form id="leadForm" action="https://formspree.io/f/xojnqpoq" method="POST">
-              <div>
-                <label for="requestType">I’m interested in</label>
-                <select id="requestType" name="request_type">
-                  <option value="Free website preview">Free website preview</option>
-                  <option value="Project quote">Project quote</option>
-                  <option value="General question">General question</option>
-                </select>
-              </div>
-              <div class="form-two">
-                <div><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required maxlength="120" aria-describedby="nameError"><p class="field-error" id="nameError"></p></div>
-                <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254" aria-describedby="emailError"><p class="field-error" id="emailError"></p></div>
-              </div>
-              <div class="form-two">
-                <div><label for="business">Business name <span class="fine">(optional)</span></label><input id="business" name="business" type="text" autocomplete="organization" maxlength="150"></div>
-                <div><label for="website">Website or social page <span class="fine">(optional)</span></label><input id="website" name="website" type="text" inputmode="url" maxlength="500" placeholder="Website or profile link"></div>
-              </div>
-              <div class="form-two">
-                <div><label for="industry">Industry <span class="fine">(optional)</span></label><select id="industry" name="industry"><option value="">Select an industry</option><option>Retail or product brand</option><option>Clothing or fashion</option><option>Restaurant, café, or bar</option><option>Hospitality</option><option>Automotive or dealership</option><option>Home or local services</option><option>Professional services</option><option>Corporate or organization</option><option>Creative or personal brand</option><option>Other</option></select></div>
-                <div><label for="siteType">Website type <span class="fine">(optional)</span></label><select id="siteType" name="site_type"><option value="">Not sure yet</option><option>Online store</option><option>Product catalog</option><option>Restaurant or hospitality website</option><option>Appointment or booking website</option><option>Portfolio or personal website</option><option>Company or informational website</option><option>Service business website</option><option>Custom web application</option><option>Other</option></select></div>
-              </div>
-              <div>
-                <label for="package">Package <span class="fine">(optional)</span></label>
-                <select id="package" name="package"><option value="">Not sure yet</option><option>Starter</option><option>Business</option><option>Redesign</option><option>Online Store</option><option>Custom Development</option></select>
-              </div>
-              <fieldset class="feature-picker"><legend>What should the site do? <span class="fine">(optional)</span></legend><div>
-                <label><input type="checkbox" name="feature_checkout" value="Checkout"> Accept payments</label>
-                <label><input type="checkbox" name="feature_inventory" value="Catalog or inventory"> Show a catalog or inventory</label>
-                <label><input type="checkbox" name="feature_ordering" value="Online ordering"> Take online orders</label>
-                <label><input type="checkbox" name="feature_reservations" value="Reservations"> Take reservations</label>
-                <label><input type="checkbox" name="feature_appointments" value="Appointment booking"> Book appointments</label>
-                <label><input type="checkbox" name="feature_inquiries" value="Inquiry or quote requests"> Collect inquiries or quotes</label>
-                <label><input type="checkbox" name="feature_accounts" value="Accounts or private tools"> Sign-ins or private tools</label>
-                <label><input type="checkbox" name="feature_integration" value="Existing platform connection"> Connect an existing platform</label>
-              </div></fieldset>
-              <div>
-                <label for="message">Tell me a little about the project</label>
-                <textarea id="message" name="message" maxlength="3000" required placeholder="What should people be able to do on your site? If you use a platform already, include its name. Please don’t include passwords or payment details." aria-describedby="messageError"></textarea>
-                <p class="field-error" id="messageError"></p>
-              </div>
-              <input type="hidden" name="_subject" value="New Lead - Jessop Web Design">
-              <input type="hidden" name="_redirect" value="https://jessopwebdesign.com/thanks.html">
-              <div class="sr" aria-hidden="true"><label for="extraField">Leave blank</label><input type="text" id="extraField" name="_gotcha" tabindex="-1" autocomplete="off"></div>
-              <button class="btn primary" type="submit">Send Request</button>
-              <p class="form-status" id="formStatus" role="status" aria-live="polite" aria-atomic="true"></p>
-              <p class="form-error" id="formError" role="alert"></p>
-              <p class="fine">By sending this, you’re asking Jessop Web Design to reply to your inquiry. A preview request does not commit you to a purchase.</p>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-
-  <footer class="jwd-footer" id="site-footer" aria-label="Site footer">
+  </aside><header class="v10-header" id="v10-header"><div class="v10-nav-wrap"><a class="v10-brand" href="/" aria-label="Jessop Web Design home"><img src="/assets/jwd-mark.webp" width="106" height="54" alt=""><span>Jessop Web Design</span></a><button class="v10-menu-toggle" id="v10-menu" type="button" aria-expanded="false" aria-controls="v10-nav" aria-label="Open navigation"><span></span><span></span></button><nav id="v10-nav" class="v10-nav" aria-label="Primary"><a href="/" aria-current="page">Home</a><a href="/about/">About Us</a><div class="v10-service-nav"><div class="v10-service-row"><a href="/services/">Services</a><button class="v10-service-toggle" aria-label="Show service pages" aria-expanded="false" aria-controls="v10-services-menu" type="button">⌄</button></div><div class="v10-service-menu" id="v10-services-menu" hidden><a href="/services/web-design/">Web design &amp; development</a><a href="/services/ecommerce/">E-commerce &amp; storefronts</a><a href="/services/seo/">SEO foundations</a><a href="/services/digital-content/">Digital content &amp; marketing</a><a href="/services/analytics/">Analytics &amp; reporting</a><a href="/services/website-care/">Website care &amp; updates</a><a href="/services/custom-development/">Custom web applications</a><a href="/services/automation/">Automation discovery</a></div></div><a href="/portfolio/">Portfolio</a><a href="/pricing/">Pricing</a><a href="/contact/">Contact</a><a href="/contact/?intent=preview" class="v10-nav-cta">Free Preview</a></nav></div></header><main id="main" tabindex="-1"><section id="top" class="v10-hero v10-hero--home" aria-labelledby="hero-title" data-v10><div class="v10-media" aria-hidden="true" style="--v10-poster:url('/assets/jwd-v10-home.webp')"><video class="v10-film" data-src="/assets/jwd-v10-home.mp4" data-mobile-src="/assets/jwd-v10-home-mobile.mp4" muted playsinline loop preload="none" tabindex="-1" disablepictureinpicture disableremoteplayback></video></div><div class="v10-hero-copy"><p class="v10-kicker">Independent digital studio · Churchville, Virginia</p><h1 id="hero-title">Digital experiences.<br><em>Without compromise.</em></h1><p class="v10-hero-desc">Custom websites, digital storefronts and purposeful development for businesses in the Shenandoah Valley and nationwide.</p><div class="v10-hero-actions"><a class="v10-button v10-button--primary" href="/contact/?intent=preview">Request a free homepage preview</a><a class="v10-button" href="/portfolio/">Explore our work</a></div></div><a class="v10-scroll" href="#content-start">Explore <span aria-hidden="true">↓</span></a></section><div id="content-start"></div><section class="v10-intro" id="about" data-v10><div class="v10-wrap v10-intro-grid"><p class="v10-kicker">An independent studio, Virginia / nationwide</p><div><h2>Designed to make a <em>lasting impression.</em></h2><p>Jessop Web Design builds custom-coded websites, online stores, and purposeful digital experiences for businesses that want to look established and make it easier for customers to take action.</p><a class="v10-text-link" href="/about/">Meet the studio</a></div></div></section><section class="v10-selected" id="work" data-v10><div class="v10-wrap"><div class="v10-section-head"><div><p class="v10-kicker">Selected concept work</p><h2>See the difference.</h2></div><a class="v10-text-link" href="/portfolio/">Explore the full portfolio</a></div><div class="v10-selected-grid"><a href="/portfolio/night-shift/" data-v10><figure><img src="/assets/preview-night-shift-desktop-1280.webp" width="1280" height="800" alt="Night Shift automotive detailing website concept" loading="lazy"></figure><span>Automotive detailing · Concept</span><h3>Night Shift</h3></a><a href="/portfolio/plumbline/" data-v10><figure><img src="/assets/preview-plumbline-desktop-1280.webp" width="1280" height="800" alt="Plumbline contractor website concept" loading="lazy"></figure><span>Construction · Concept</span><h3>Plumbline</h3></a></div><p class="v10-muted">These are independent interactive concepts, not commissioned client projects.</p></div></section><section class="v10-capabilities" id="services" data-v10><div class="v10-wrap"><div class="v10-section-head"><div><p class="v10-kicker">What we do</p><h2>Build. Be found.<br>Keep moving forward.</h2></div><a class="v10-text-link" href="/services/">Explore all eight capabilities</a></div><div class="v10-cap-list"><a href="/services/web-design/"><span>01</span><strong>Web design &amp; development</strong><small>Purposeful websites and custom-coded experiences.</small></a><a href="/services/ecommerce/"><span>02</span><strong>E-commerce &amp; storefronts</strong><small>Clear, compatible shopping experiences.</small></a><a href="/services/seo/"><span>03</span><strong>SEO &amp; digital growth foundations</strong><small>Search setup, useful content, analytics and scoped care.</small></a></div><p id="pricing"><a class="v10-text-link" href="/pricing/">View transparent website pricing</a></p></div></section><section class="v10-cta" id="contact" data-v10><div class="v10-wrap"><p class="v10-kicker">Start a project</p><h2>Make the next move.</h2><p>See a personalized homepage direction, free and with no obligation.</p><a class="v10-button v10-button--primary" href="/contact/?intent=preview">Get a Free Homepage Preview</a></div></section></main><footer class="jwd-footer" id="site-footer" aria-label="Site footer">
     <div class="wrap">
       <div class="jwd-footer-grid">
         <div class="jwd-footer-brandblock">
-          <a class="jwd-footer-brand" href="#top"><img src="assets/jwd-mark.webp" width="106" height="54" alt="" loading="lazy" decoding="async"><span>Jessop Web Design</span></a>
+          <a class="jwd-footer-brand" href="/"><img src="/assets/jwd-mark.webp" width="106" height="54" alt="" loading="lazy" decoding="async"><span>Jessop Web Design</span></a>
           <p class="jwd-footer-summary">Independent web design and development. Custom websites, online stores, and web apps built around what your customers need to do.</p>
         </div>
         <nav aria-labelledby="jwd-footer-navigation">
           <h2 class="jwd-footer-heading" id="jwd-footer-navigation">Explore</h2>
           <ul class="jwd-footer-list">
-            <li><a href="#services">Services</a></li>
-            <li><a href="#work">Portfolio</a></li>
-            <li><a href="#pricing">Pricing</a></li>
-            <li><a href="#about">About</a></li>
+            <li><a href="/services/">All Services</a></li>
+            <li><a href="/portfolio/">Portfolio</a></li>
+            <li><a href="/pricing/">Pricing</a></li>
+            <li><a href="/about/">About</a></li>
             <li><a href="/augusta-county-web-design.html">Local Web Design</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="/contact/?intent=preview">Contact</a></li>
           </ul>
         </nav>
         <div>
@@ -1339,13 +984,13 @@
           <h2 class="jwd-footer-heading">Get in touch</h2>
           <a class="jwd-footer-email" href="mailto:jessopwebdesign@gmail.com">jessopwebdesign@gmail.com</a>
           <p class="jwd-footer-preview-note">See a personalized homepage concept before you decide. No payment or obligation.</p>
-          <a class="btn primary jwd-footer-cta" href="#contact" data-intent="Free website preview">Get a Free Website Preview</a>
+          <a class="btn primary jwd-footer-cta" href="/contact/?intent=preview" data-intent="Free website preview">Get a Free Website Preview</a>
         </div>
       </div>
       <div class="jwd-footer-bar">
         <p class="jwd-footer-copyright">© <span id="y">2026</span> Jessop Web Design</p>
         <div class="jwd-footer-tools">
-          <a href="privacy.html">Privacy Policy</a>
+          <a href="/privacy.html">Privacy Policy</a>
           <a href="#top">Back to Top</a>
           <button id="site-motion" class="footer-motion" type="button" role="switch" aria-checked="false" aria-label="Background motion" hidden>Motion <span aria-hidden="true">off</span></button>
         </div>
@@ -1354,49 +999,4 @@
         </div>
       </div>
     </div>
-  </footer>
-
-  <script>
-    const yearEl = document.getElementById("y");
-    if (yearEl) yearEl.textContent = String(new Date().getFullYear());
-
-    const menuBtn = document.getElementById("menuBtn");
-    const mobileMenu = document.getElementById("mobileMenu");
-    const smallNav = matchMedia("(max-width: 1000px)");
-    menuBtn.hidden = false;
-    function setMenu(open, restore = false) {
-      menuBtn.setAttribute("aria-expanded", String(open));
-      menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-      mobileMenu.hidden = !open;
-      if (restore) menuBtn.focus();
-    }
-    menuBtn.addEventListener("click", () => setMenu(mobileMenu.hidden));
-    document.addEventListener("keydown", event => {
-      if (event.key === "Escape" && !mobileMenu.hidden) setMenu(false, true);
-    });
-    document.addEventListener("pointerdown", event => {
-      if (!mobileMenu.hidden && !event.target.closest("header")) setMenu(false, mobileMenu.contains(document.activeElement));
-    });
-    smallNav.addEventListener("change", () => setMenu(false));
-    mobileMenu.querySelectorAll("a[href^='#']").forEach(link => {
-      link.addEventListener("click", event => {
-        const target = document.getElementById(link.hash.slice(1));
-        const heading = target?.querySelector("h1,h2");
-        setMenu(false);
-        if (!target || !heading) return;
-        event.preventDefault();
-        if (location.hash !== link.hash) history.pushState(null,"",link.hash);
-        heading.tabIndex = -1;
-        heading.focus({preventScroll:true});
-        target.scrollIntoView({block:"start"});
-      });
-    });
-
-  </script>
-  <script defer src="assets/jwd-contact.js"></script>
-  <script defer src="assets/jwd-systems-start.js"></script>
-  <script defer src="assets/jwd-22-entry.js"></script>
-  <script defer src="assets/jwd-scroll-reveal.js"></script>
-  <script defer src="assets/jwd-holiday.js"></script>
-</body>
-</html>
+  </footer><script defer src="/assets/jwd-v10.js"></script><script defer src="/assets/jwd-22-entry.js"></script><script defer src="/assets/jwd-v10-holiday.js"></script></body></html>

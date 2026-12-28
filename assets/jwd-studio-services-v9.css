@@ -1,0 +1,23 @@
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.3s}
+body.studio-service-page{background:#07111b;color:#e3f0f1}
+.studio-service-page .header{background:#09141df5}
+.studio-service-page .kinetic-service-hero{background:#040d14!important;min-height:clamp(480px,68vh,710px);display:flex;align-items:center;padding-block:72px}
+.studio-service-page .kinetic-service-hero .service-wave{opacity:1;background-image:linear-gradient(90deg,#040d14f7 0%,#040d14e8 24%,#040d147a 51%,#040d1422 82%),var(--studio-service-art,url('/assets/jwd-v9-studio-poster.webp'));background-position:68% center;background-size:cover;transform:translateY(calc(var(--travel,0)*-22px)) scale(1.045)}
+.studio-service-page .kinetic-service-hero h1{font:900 clamp(3.35rem,6.4vw,6.8rem)/.96 var(--display,Manrope,sans-serif);letter-spacing:-.077em;max-width:14ch;color:#f3fbfc;text-shadow:0 5px 35px #000b}
+.studio-service-page .lead{color:#d4e5e8;max-width:46ch;font-size:clamp(1.02rem,1.5vw,1.22rem);line-height:1.6}
+.studio-service-page .content{padding-block:clamp(55px,7vw,100px)}
+.studio-service-page .content h2{font-size:clamp(2.15rem,4vw,4.2rem);line-height:1;letter-spacing:-.055em}
+.studio-service-page .content:nth-of-type(2n){background:#0b1c25}
+.studio-service-page .steps{background:transparent;border:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5%;margin-top:32px}
+.studio-service-page .step{border:0;border-top:1px solid #5d8790;border-radius:0;background:transparent;padding:26px 0;min-height:unset}
+.studio-service-page .step span{color:#83e7d9;font-size:.83rem}
+.studio-service-page .step h3{font-size:clamp(1.35rem,2.1vw,2rem)}
+.studio-service-page .service-list{background:transparent;border:0}
+.studio-service-page .service-list li{padding:23px 0;border-color:#405c66}
+.studio-service-page[data-service-art="product"]{--studio-service-art:url('/assets/jwd-v9-studio-poster.webp')}
+.studio-service-page[data-service-art="commerce"]{--studio-service-art:url('/assets/exp-apparel-hero.webp')}
+.studio-service-page[data-service-art="local"]{--studio-service-art:url('/assets/preview-ridge-and-root-desktop-1280.webp')}
+.studio-service-page[data-service-art="portfolio"]{--studio-service-art:url('/assets/preview-night-shift-desktop-1280.webp')}
+@media(max-width:700px){.studio-service-page .kinetic-service-hero{min-height:0;padding-block:55px}.studio-service-page .kinetic-service-hero h1{font-size:clamp(2.7rem,9vw,4.4rem)}.studio-service-page .kinetic-service-hero .service-wave{background-position:65% center;background-image:linear-gradient(90deg,#040d14f6,#040d14a0),var(--studio-service-art,url('/assets/jwd-v9-studio-poster.webp'))}.studio-service-page .steps{grid-template-columns:1fr;gap:10px}.studio-service-page .step{padding:18px 0}}
+@media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none!important}.studio-service-page .kinetic-service-hero .service-wave{transform:none}}

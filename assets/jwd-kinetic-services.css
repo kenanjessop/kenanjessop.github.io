@@ -1,0 +1,9 @@
+:root{--v6-ice:#a3fff0;--v6-teal:#58e8d7;--v6-blue:#55a7ff}
+.kinetic-service-hero{isolation:isolate;position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 45%,#21576b66,transparent 58%),#071522}
+.kinetic-service-hero .service-wave{position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,#071522fa,#0715229c 55%,#07152247),url('/assets/jwd-v5-engineer.svg') right center/cover no-repeat;opacity:.66;transform:translateY(calc(var(--travel,0)*-22px)) scale(1.04)}
+.kinetic-service-hero h1{font-weight:900;color:#effbff;text-shadow:0 5px 24px #07101d}
+section[data-kinetic]{position:relative;isolation:isolate}
+section[data-kinetic]::before{content:"";position:absolute;top:0;left:0;width:calc(var(--v6-in,1)*100%);height:1px;background:linear-gradient(90deg,#77ffe0,#45adf9,transparent);box-shadow:0 0 14px #77ffc94a;pointer-events:none}
+section[data-kinetic] .step{transform:translateY(calc((1 - var(--v6-in,1))*10px))}
+@media(max-width:700px){.kinetic-service-hero .service-wave{background-position:72% center;opacity:.48}}
+@media(prefers-reduced-motion:reduce){section[data-kinetic] .step,.kinetic-service-hero .service-wave{transform:none}}

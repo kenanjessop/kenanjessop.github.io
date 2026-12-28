@@ -1,0 +1,15 @@
+
+/* Same full-source rendering behavior as the approved standalone prototype.
+   No complementary CSS mask or crossfade and no canvas layout writes per frame. */
+#jwd-v26-stage{position:absolute;top:0;left:0;z-index:90;pointer-events:none;width:100%;height:100%;display:none;will-change:transform}
+html.v10-motion.v26-active:not(.x22-open) #jwd-v26-stage{display:block}
+html.v10-motion.v26-active:not(.x22-open) .v26-owned{opacity:0!important}
+html:has(:focus-visible) #jwd-v26-stage,html:has(form:focus-within) #jwd-v26-stage,html.x22-open #jwd-v26-stage{display:none!important}
+html:has(:focus-visible) .v26-owned,html:has(form:focus-within) .v26-owned,html.x22-open .v26-owned{opacity:1!important}
+@media(prefers-reduced-motion:reduce){#jwd-v26-stage{display:none!important}.v26-owned{opacity:1!important}}
+
+
+/* Border-only ownership keeps structural backgrounds native while visible rules dissolve. */
+@media(prefers-reduced-motion:no-preference){
+ html.v10-motion.v26-active:not(.x22-open):not(:has(:focus-visible)):not(:has(form:focus-within)) .v27-border-owned{border-color:transparent!important}
+}
