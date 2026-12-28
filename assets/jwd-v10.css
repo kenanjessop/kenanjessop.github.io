@@ -259,7 +259,7 @@ html.v10-motion .v12-reveal-started{animation:v12-editorial .45s cubic-bezier(.2
  .v10-page .v10-header .v10-nav.v10-open{padding-bottom:max(20px,env(safe-area-inset-bottom,0px))!important}
 }
 @media(max-width:800px){
- .v10-home .v10-hero{min-height:max(540px,calc(100svh - var(--v11-promo-h,0px) - env(safe-area-inset-top,0px)))!important}
+ .v10-home .v10-hero{min-height:max(540px,calc(var(--jwd-home-vh,100svh) - var(--v11-promo-h,0px) - env(safe-area-inset-top,0px)))!important}
  .v10-page .v10-hero-copy.v12-enter{animation-duration:.3s!important}
  .v10-page .v12-reveal-started{animation:none!important}
 }
@@ -310,6 +310,6 @@ html:has(:focus-visible) .v26-owned,html:has(form:focus-within) .v26-owned,html.
    mobile controls cannot expose readable next-section text at opening. */
 @supports (height:100lvh) and (height:100svh){
  @media(max-width:800px) and (orientation:portrait){
-  .v10-page .v10-hero{margin-bottom:max(0px,calc(100lvh - 100svh))!important}
+  .v10-page .v10-hero{margin-bottom:var(--jwd-home-gap,max(0px,calc(100lvh - 100svh)))!important}
  }
 }

@@ -24,6 +24,34 @@ function sync(){enabled=allowed();root.classList.toggle("v10-motion",enabled);if
 motion?.addEventListener("click",()=>{if(reduce.matches)return;try{localStorage.setItem("jwd-background-motion",enabled?"off":"on")}catch{}sync();dispatchEvent(new Event("storage"))});reduce.addEventListener?.("change",sync);addEventListener("storage",sync);
 const promo=document.getElementById("jwd-holiday"),hero=document.querySelector(".v10-hero");
 const responsive=matchMedia("(max-width:800px)");
+// Some in-app browsers resize the whole web view as the toolbars move.
+// Capture the CSS viewport once per phone layout. Leave banner sizing live.
+if(hero?.matches(".v10-home .v10-hero--home") && window.CSS?.supports("height","100svh")){
+ const portrait=matchMedia("(orientation:portrait)");
+ let layout="";
+ function sizeHomeHero(){
+  const next=responsive.matches && portrait.matches ? String(root.clientWidth) : "";
+  if(next===layout)return;
+  layout=next;
+  hero.style.removeProperty("--jwd-home-vh");
+  hero.style.removeProperty("--jwd-home-gap");
+  if(!layout)return;
+  const probe=document.createElement("div");
+  probe.style.cssText="position:fixed;visibility:hidden;pointer-events:none;inset:0 auto auto 0;width:0;height:100svh";
+  document.body.appendChild(probe);
+  const height=probe.getBoundingClientRect().height;
+  const gap=getComputedStyle(hero).marginBottom;
+  probe.remove();
+  if(height>0){
+   hero.style.setProperty("--jwd-home-vh",height+"px");
+   hero.style.setProperty("--jwd-home-gap",gap);
+  }else layout="";
+ }
+ sizeHomeHero();
+ addEventListener("resize",sizeHomeHero,{passive:true});
+ addEventListener("pageshow",sizeHomeHero);
+ portrait.addEventListener?.("change",sizeHomeHero);
+}
 let lastPromo=-1;
 function measurePromo(){
  const height=Math.round((promo?.offsetHeight||0)*10)/10;

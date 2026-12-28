@@ -40,6 +40,7 @@ html[data-jwd-holiday] .jwd-holiday {
   font-size:.78rem;font-weight:900;line-height:1.2;text-decoration:none;text-align:center;
   transition:background-color .2s,color .2s,transform .2s;
 }
+.v10-page .jwd-holiday__cta {color:#03131b}
 .jwd-holiday__cta:hover {background:#d2fff7;color:#071e22;transform:translateY(-2px)}
 .jwd-holiday__cta:active {transform:translateY(0)}
 .jwd-holiday__snow {position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
